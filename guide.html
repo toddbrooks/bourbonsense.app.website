@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>How to use BourbonSense</title>
-<meta name="description" content="A guide to BourbonSense: recording a tasting on the flavor wheel, reading a signature, comparing tastings, finding similar bottles, sharing with friends and tasting a bottle again.">
+<meta name="description" content="A guide to BourbonSense: recording a tasting on the flavor wheel, reading a signature, tasting a blind flight, comparing tastings, finding similar bottles, sharing with friends and tasting a bottle again.">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#EFE6D2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1C1714" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F6F4EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121412" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
@@ -30,22 +30,23 @@
   <section>
     <div class="wrap">
       <div class="label">Guide</div>
-      <h2 style="font-size: clamp(40px, 6vw, 64px);">How to use BourbonSense</h2>
-      <hr class="double">
-      <p class="intro">BourbonSense has four tabs: <strong>Ledger</strong> (your tastings), <strong>Search</strong> (find similar), <strong>Scan</strong> (receive a friend's note) and <strong>Settings</strong>. This guide walks through each, in the order you'll probably use them.</p>
+      <h2 style="font-size: clamp(38px, 5.5vw, 60px);">How to use BourbonSense</h2>
+      <hr class="rule">
+      <p class="intro">The tab bar along the bottom has <strong>Ledger</strong> (your tastings), <strong>Search</strong> (find similar), the green <strong>+</strong> (a new tasting, from any tab), <strong>Scan</strong> (a friend's note) and <strong>Settings</strong>. Pages you open from a tab, like a tasting or a bottle, hide the bar; go back to see it again. This guide walks through it all in the order you'll probably use it.</p>
       <ul class="toc">
         <li><a href="#start">1. Getting started</a></li>
         <li><a href="#tasting">2. Record a tasting</a></li>
         <li><a href="#wheel">3. The flavor wheel</a></li>
         <li><a href="#ledger">4. The Ledger</a></li>
-        <li><a href="#signature">5. Reading a signature</a></li>
-        <li><a href="#compare">6. Compare two tastings</a></li>
-        <li><a href="#similar">7. Find similar bottles</a></li>
-        <li><a href="#share">8. Share a tasting</a></li>
-        <li><a href="#scan">9. Receive a friend's note</a></li>
-        <li><a href="#again">10. Taste a bottle again</a></li>
-        <li><a href="#bottles">11. Your bottles</a></li>
-        <li><a href="#settings">12. Settings and backup</a></li>
+        <li><a href="#signature">5. A tasting's page</a></li>
+        <li><a href="#flight">6. Taste a flight</a></li>
+        <li><a href="#compare">7. Compare two tastings</a></li>
+        <li><a href="#similar">8. Find similar bottles</a></li>
+        <li><a href="#share">9. Share a tasting</a></li>
+        <li><a href="#scan">10. Receive a friend's note</a></li>
+        <li><a href="#again">11. Taste a bottle again</a></li>
+        <li><a href="#bottles">12. Your bottles</a></li>
+        <li><a href="#settings">13. Settings and backup</a></li>
       </ul>
     </div>
   </section>
@@ -59,11 +60,11 @@
           <h3>Getting started</h3>
           <ol>
             <li>Enter your date of birth. BourbonSense is for adults of legal drinking age (21 and over in the US); only the result is kept, never the date.</li>
-            <li>Read the three short introduction screens, or skip them.</li>
+            <li>Read the short introduction screens, or skip them.</li>
             <li>Enter the name your friends will see on notes you share (optional; you can change it later in Settings).</li>
-            <li>A short tour shows you around the Ledger, a tasting's page and the other tabs. You can skip it at any step and replay it from <strong>Settings → Show the Tour</strong>.</li>
+            <li>A short tour shows you around the Ledger, a tasting's page and the other tabs. You can skip it at any step and replay it from <strong>Settings → Show the tour</strong>.</li>
           </ol>
-          <p>Your Ledger starts with a few example tastings, marked <span class="label">Example</span>, so Compare and Find similar have something to work with. You can delete them.</p>
+          <p>Your Ledger starts with a few example tastings, named <strong>Example:</strong>, so Compare and Similar have something to work with. You can delete them.</p>
         </div>
       </div>
 
@@ -71,18 +72,19 @@
         <div>
           <div class="label">2</div>
           <h3>Record a tasting</h3>
-          <p>Tap <strong>New Tasting</strong> on the Ledger. A tasting has six steps; skip any you like. It's saved after the first step and every change after that is saved as you go.</p>
+          <p>Tap the green <strong>+</strong> in the middle of the tab bar. A tasting has six steps; the bar at the top shows where you are, and you can tap a segment to jump to it or skip any step.</p>
           <dl class="terms">
-            <div><dt>Bottle</dt><dd>Pick a bottle you've tasted before, or add one: name, distillery, edition, proof, age, batch, barrel and more. Scan its barcode and BourbonSense fills in what it knows. Note the day you opened it and how full it is.</dd></div>
+            <div><dt>Bottle</dt><dd>Search your bottles, add a new one (name, distillery, edition, proof, age, batch, barrel and more), or <strong>Scan barcode</strong> and BourbonSense fills in what it knows. Note the day you opened it and how full it is.</dd></div>
             <div><dt>Nose</dt><dd>Pick the color in the glass, then the flavors you smell on the wheel.</dd></div>
             <div><dt>Palate</dt><dd>The flavors you taste, on the palate's wheel (it adds mouthfeel).</dd></div>
             <div><dt>Finish</dt><dd>Short, medium or long, with an optional note.</dd></div>
-            <div><dt>Rating</dt><dd>Up to five stars in half steps, and a verdict: Pass, Try, Buy or Bunker (stock up).</dd></div>
+            <div><dt>Rating</dt><dd>Up to five stars in half steps, and a verdict: <span class="tag pass">Pass</span> not for me, <span class="tag try">Try</span> worth a pour, <span class="tag buy">Buy</span> want a bottle, <span class="tag bunker">Bunker</span> buy a backup. Tap the chosen verdict again to clear it.</dd></div>
             <div><dt>Notes</dt><dd>Nose, palate and general notes, and up to four photos. Photos stay on your phone.</dd></div>
           </dl>
+          <p>When you save, the pour gets an entry number. <strong>Pour another</strong> starts the next tasting.</p>
         </div>
         <figure class="phone">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="images/ledger-dark.jpg"><img src="images/ledger-light.jpg" width="540" height="1174" loading="lazy" alt="The Ledger with the New Tasting button at the top."></picture>
+          <picture><source media="(prefers-color-scheme: dark)" srcset="images/bottle-step-dark.jpg"><img src="images/bottle-step-light.jpg" width="540" height="1174" loading="lazy" alt="The Bottle step: search your bottles, New bottle, Scan barcode, Type a barcode, and Taste a flight."></picture>
         </figure>
       </div>
 
@@ -91,16 +93,20 @@
           <div class="label">3</div>
           <h3>The flavor wheel</h3>
           <ol>
-            <li>Tap a family on the wheel (sweet, fruit, grain, spice, wood, nut and roast, floral and herbal) to see its flavors.</li>
-            <li>Tap a flavor to add it as a hint <span class="dots">●</span>.</li>
-            <li>Tap it again for clear <span class="dots">●●</span>, and a third time for dominant <span class="dots">●●●</span>.</li>
-            <li>A fourth tap removes it, with Undo in case you didn't mean to.</li>
+            <li>Tap a family on the wheel (sweet, fruit, grain, spice, wood, nut and roast, floral and herbal) to see its flavors. The chips across the top switch families; <strong>Wheel</strong> goes back.</li>
+            <li>Each flavor has three dots: a hint <span class="dots">●○○</span>, clear <span class="dots">●●○</span> or dominant <span class="dots">●●●</span>. Tap the dot for the strength you found.</li>
+            <li>Everything you picked shows under <strong>Selected</strong>; tap one there to change its strength.</li>
           </ol>
-          <p>Everything you picked shows under <strong>Selected</strong>, and the flavors you use most often wait under <strong>Recent</strong>, so a repeat tasting takes a minute or two.</p>
+          <p>The flavors you use most wait under <strong>Recent</strong>, so a repeat tasting takes a minute or two.</p>
         </div>
-        <figure class="phone">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="images/wheel-dark.jpg"><img src="images/wheel-light.jpg" width="540" height="1174" loading="lazy" alt="The nose step with the glass color and the flavor wheel."></picture>
-        </figure>
+        <div class="stack">
+          <figure class="phone">
+            <picture><source media="(prefers-color-scheme: dark)" srcset="images/wheel-dark.jpg"><img src="images/wheel-light.jpg" width="540" height="1174" loading="lazy" alt="The nose step with the glass color and the flavor wheel."></picture>
+          </figure>
+          <figure class="phone">
+            <picture><source media="(prefers-color-scheme: dark)" srcset="images/flavors-dark.jpg"><img src="images/flavors-light.jpg" width="540" height="1174" loading="lazy" alt="The fruit flavors, each with three strength dots."></picture>
+          </figure>
+        </div>
       </div>
 
       <div class="guide-step" id="ledger">
@@ -108,154 +114,203 @@
           <div class="label">4</div>
           <h3>The Ledger</h3>
           <ul>
-            <li><strong>Mine / From friends</strong> switches between your tastings and the notes friends sent you.</li>
-            <li><strong>Search</strong> looks through bottle names, distilleries and your notes.</li>
-            <li><strong>Filter</strong> narrows the list, for example by verdict or proof; <strong>Rating</strong>, <strong>Name</strong> and <strong>Dist.</strong> sort it.</li>
-            <li><strong>By bottle</strong> shows one row per bottle, with how many times you've tasted it.</li>
-            <li>Tap a row to open the tasting. Deleted something by mistake? Tap <strong>Undo</strong> within 10 seconds.</li>
+            <li><strong>Mine</strong> and <strong>Friends</strong> switch between your pours and the notes friends sent you.</li>
+            <li><strong>Each pour</strong> lists every tasting; <strong>By bottle</strong> shows each bottle once, with how many pours you've logged and how full it was last time.</li>
+            <li>Tap a column head (<strong>Bottle</strong>, <strong>Proof</strong>, <strong>★</strong> or the verdict) to sort; again to flip; a third time for newest first.</li>
+            <li>Type in the search field to find a bottle, distillery or note; <strong>Filter</strong> narrows by verdict and proof.</li>
+            <li>A flight you haven't saved yet waits at the top.</li>
           </ul>
-          <p>Each row shows a small palate shape, the stars and the verdict stamp, so you can scan your Ledger for the pours you liked.</p>
+          <p>Each row shows a small palate shape, the stars and the verdict, so you can scan your Ledger for the pours you liked.</p>
         </div>
-        <figure class="phone">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="images/ledger-dark.jpg"><img src="images/ledger-light.jpg" width="540" height="1174" loading="lazy" alt="The Ledger's switch, filter and sort chips above the list."></picture>
-        </figure>
+        <div class="stack">
+          <figure class="phone">
+            <picture><source media="(prefers-color-scheme: dark)" srcset="images/ledger-dark.jpg"><img src="images/ledger-light.jpg" width="540" height="1174" loading="lazy" alt="The Ledger, Each pour, with column heads for bottle, proof, stars and verdict."></picture>
+            <figcaption class="hint">Each pour</figcaption>
+          </figure>
+          <figure class="phone">
+            <picture><source media="(prefers-color-scheme: dark)" srcset="images/ledger-bottle-dark.jpg"><img src="images/ledger-bottle-light.jpg" width="540" height="1174" loading="lazy" alt="The Ledger, By bottle, with a count of pours per bottle."></picture>
+            <figcaption class="hint">By bottle</figcaption>
+          </figure>
+        </div>
       </div>
 
       <div class="guide-step" id="signature">
         <div>
           <div class="label">5</div>
-          <h3>Reading a signature</h3>
-          <p>A tasting's page shows its <strong>signature</strong>: a radar with one spoke per flavor family, drawn separately for the nose and the palate. The palate adds an eighth spoke, mouthfeel (creamy, oily, warming and so on). The further a point reaches, the more that family stood out, from the flavors you picked and how strongly.</p>
-          <p>Under each radar are the flavors you picked, with their dots, and your notes for that stage. Below them: the finish, your notes, and the buttons <strong>Share</strong>, <strong>Taste Again</strong>, <strong>Compare</strong>, <strong>Find Similar</strong>, <strong>Edit</strong> and <strong>Delete</strong>.</p>
+          <h3>A tasting's page</h3>
+          <p>A tasting opens on its <strong>signature</strong>: a radar with one spoke per flavor family. <strong>Nose</strong>, <strong>Palate</strong> and <strong>Finish</strong> are tabs, and it opens on Palate, which adds an eighth spoke, mouthfeel (creamy, oily, warming and so on). The further a point reaches, the more that family stood out.</p>
+          <p>Under the radar are the flavors you picked, with their dots, and your notes. <strong>The bottle</strong> at the end lists every fact you filled in, with <strong>Edit</strong>.</p>
+          <ul>
+            <li><strong>Share</strong>, <strong>Compare</strong> and <strong>Similar</strong> stay at the bottom while you scroll.</li>
+            <li>The pencil edits; the <strong>⋯</strong> menu has <strong>Edit</strong>, <strong>Taste again</strong> and <strong>Delete</strong>.</li>
+            <li>Tap the bottle's name to open the bottle.</li>
+          </ul>
         </div>
         <div class="stack">
           <figure class="phone">
-            <picture><source media="(prefers-color-scheme: dark)" srcset="images/signature-dark.jpg"><img src="images/signature-light.jpg" width="540" height="1174" loading="lazy" alt="A tasting's nose signature: seven flavor families."></picture>
+            <picture><source media="(prefers-color-scheme: dark)" srcset="images/nose-dark.jpg"><img src="images/nose-light.jpg" width="540" height="1174" loading="lazy" alt="A tasting's Nose tab: seven flavor families."></picture>
             <figcaption class="hint">Nose</figcaption>
           </figure>
           <figure class="phone">
-            <picture><source media="(prefers-color-scheme: dark)" srcset="images/palate-dark.jpg"><img src="images/palate-light.jpg" width="540" height="1174" loading="lazy" alt="The same tasting's palate signature, with mouthfeel as an eighth family."></picture>
+            <picture><source media="(prefers-color-scheme: dark)" srcset="images/palate-dark.jpg"><img src="images/palate-light.jpg" width="540" height="1174" loading="lazy" alt="The same tasting's Palate tab, with mouthfeel as an eighth family."></picture>
             <figcaption class="hint">Palate</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="guide-step" id="flight">
+        <div>
+          <div class="label">6 <span class="tag new">New</span></div>
+          <h3>Taste a flight</h3>
+          <p>Taste two to six pours side by side, blind or not.</p>
+          <ol>
+            <li>Tap the green <strong>+</strong>, then <strong>Taste a flight</strong> under the bottle search. Give it a name if you like, who poured, how many pours, and <strong>Blind</strong> (someone else knows the bottles) or <strong>Open</strong> (you pick each bottle as you go).</li>
+            <li>The flight shows a card per pour. Tap one to taste it: the same steps as any pour, but a blind pour skips the bottle. <strong>Save pour</strong> brings you back.</li>
+            <li>Tap two tasted pours to see how alike they are, then <strong>Overlay</strong> to compare their signatures.</li>
+            <li>Tap <strong>Reveal</strong> and pick the bottle each pour was (an open flight goes straight to the ranking). <strong>Show my ranking</strong> lists them by your stars, names your favorite, and says whether a cheaper bottle beat a pricier one.</li>
+            <li><strong>Save tastings</strong> files each pour as an ordinary tasting. Until then the flight waits at the top of the Ledger (its <strong>⋯</strong> has <strong>Discard flight</strong>).</li>
+          </ol>
+          <p>To change a pour you've tasted, use <strong>⋯ → Edit pour</strong> on the flight. Photos go on the tasting after you save the flight.</p>
+        </div>
+        <div class="stack">
+          <figure class="phone">
+            <picture><source media="(prefers-color-scheme: dark)" srcset="images/flight-dark.jpg"><img src="images/flight-light.jpg" width="540" height="1174" loading="lazy" alt="A blind flight of three pours, two picked to compare."></picture>
+            <figcaption class="hint">The flight</figcaption>
+          </figure>
+          <figure class="phone">
+            <picture><source media="(prefers-color-scheme: dark)" srcset="images/ranking-dark.jpg"><img src="images/ranking-light.jpg" width="540" height="1174" loading="lazy" alt="The ranking after the reveal, with the blind favorite."></picture>
+            <figcaption class="hint">The ranking</figcaption>
           </figure>
         </div>
       </div>
 
       <div class="guide-step" id="compare">
         <div>
-          <div class="label">6</div>
+          <div class="label">7</div>
           <h3>Compare two tastings</h3>
           <p>On a tasting's page, tap <strong>Compare</strong> and pick another tasting, yours or a friend's. You'll see:</p>
           <ul>
             <li>how similar they are, as a percentage;</li>
-            <li>the biggest differences, family by family;</li>
             <li>both signatures drawn over each other, nose and palate: the tasting you started from solid, the other dashed;</li>
-            <li>the flavors both picked, with each one's strength side by side;</li>
-            <li>the flavors only one of them has.</li>
+            <li>the biggest differences, family by family;</li>
+            <li>the flavors both picked, with each one's strength side by side, and the flavors only one of them has.</li>
           </ul>
         </div>
         <div class="stack">
           <figure class="phone">
-            <picture><source media="(prefers-color-scheme: dark)" srcset="images/compare-dark.jpg"><img src="images/compare-light.jpg" width="540" height="1174" loading="lazy" alt="Compare: a wheated bourbon and a 12-year wheated bourbon, 82% similar, with the biggest differences."></picture>
-            <figcaption class="hint">Differences</figcaption>
+            <picture><source media="(prefers-color-scheme: dark)" srcset="images/compare-dark.jpg"><img src="images/compare-light.jpg" width="540" height="1174" loading="lazy" alt="Compare: 90% similar, with both palate signatures overlaid."></picture>
+            <figcaption class="hint">Similarity</figcaption>
           </figure>
           <figure class="phone">
-            <picture><source media="(prefers-color-scheme: dark)" srcset="images/compare-radar-dark.jpg"><img src="images/compare-radar-light.jpg" width="540" height="1174" loading="lazy" alt="The two palate signatures drawn over each other, then the flavors both picked with each one's strength."></picture>
-            <figcaption class="hint">Similarities</figcaption>
+            <picture><source media="(prefers-color-scheme: dark)" srcset="images/compare-detail-dark.jpg"><img src="images/compare-detail-light.jpg" width="540" height="1174" loading="lazy" alt="Compare's biggest differences."></picture>
+            <figcaption class="hint">Differences</figcaption>
           </figure>
         </div>
       </div>
 
       <div class="guide-step" id="similar">
         <div>
-          <div class="label">7</div>
+          <div class="label">8</div>
           <h3>Find similar bottles</h3>
-          <p>Tap <strong>Find Similar</strong> on a tasting, or open the <strong>Search</strong> tab:</p>
+          <p>Tap <strong>Similar</strong> on a tasting, or open the <strong>Search</strong> tab. It opens on your newest pours and a few flavors (your most-picked ones once you've logged three pours):</p>
           <ul>
-            <li><strong>From a Tasting</strong> ranks the bottles in your Ledger by how much they taste like the one you chose.</li>
-            <li><strong>Build a Profile</strong> lets you pick the flavors you're in the mood for and finds the bottles closest to them.</li>
+            <li>Tap a pour, or use <strong>From a tasting</strong>, to rank the bottles in your Ledger by how much they taste like it.</li>
+            <li>Tap a flavor, or use <strong>Build a profile</strong>, to pick the flavors you're in the mood for and find the bottles closest to them.</li>
+            <li>Or type a bottle or a flavor.</li>
           </ul>
-          <p>Each bottle shows once, at its best match, with the flavors it shares. Weaker matches also show how they differ. <strong>Filter</strong> can include the bottle you started from.</p>
+          <p>Each bottle shows once, at its best match, with the flavors it shares; weaker matches also show how they differ. <strong>Filter</strong> can include the bottle you started from.</p>
         </div>
         <figure class="phone">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="images/similar-dark.jpg"><img src="images/similar-light.jpg" width="540" height="1174" loading="lazy" alt="Find similar results with match percentages."></picture>
+          <picture><source media="(prefers-color-scheme: dark)" srcset="images/similar-dark.jpg"><img src="images/similar-light.jpg" width="540" height="1174" loading="lazy" alt="Similar results with match percentages."></picture>
         </figure>
       </div>
 
       <div class="guide-step" id="share">
         <div>
-          <div class="label">8</div>
+          <div class="label">9</div>
           <h3>Share a tasting</h3>
           <ol>
-            <li>On one of your tastings, tap <strong>Share</strong>. The screen shows exactly what your friend will get.</li>
-            <li>Tap <strong>Show QR Code</strong> and let your friend scan it, or <strong>Send File</strong> to send it through Messages, AirDrop, email or any app.</li>
+            <li>On one of your tastings, tap <strong>Share</strong>. The screen shows exactly what your friend will get, and you can leave out any of your notes.</li>
+            <li>Tap <strong>Show QR code</strong> and let your friend scan it, or <strong>Send file</strong> to send it through Messages, AirDrop, email or any app.</li>
           </ol>
           <p>The price you paid and your photos are never shared. Your name on the note is the one in Settings.</p>
         </div>
-        <figure class="phone">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="images/share-dark.jpg"><img src="images/share-light.jpg" width="540" height="1174" loading="lazy" alt="The Share screen with Show QR Code and Send File."></picture>
-        </figure>
+        <div class="stack">
+          <figure class="phone">
+            <picture><source media="(prefers-color-scheme: dark)" srcset="images/share-dark.jpg"><img src="images/share-light.jpg" width="540" height="1174" loading="lazy" alt="The Share screen with Show QR code and Send file."></picture>
+          </figure>
+          <figure class="phone">
+            <picture><source media="(prefers-color-scheme: dark)" srcset="images/qr-dark.jpg"><img src="images/qr-light.jpg" width="540" height="1174" loading="lazy" alt="The tasting's QR code."></picture>
+          </figure>
+        </div>
       </div>
 
       <div class="guide-step" id="scan">
         <div>
-          <div class="label">9</div>
+          <div class="label">10</div>
           <h3>Receive a friend's note</h3>
-          <p>Open the <strong>Scan</strong> tab:</p>
+          <p>Open the <strong>Scan</strong> tab. The camera is right on the page: point it at your friend's QR code. The first time, your phone asks for camera access; the flashlight button sits in the corner of the camera.</p>
           <ul>
-            <li><strong>Scan with Camera</strong> reads the QR code on your friend's screen.</li>
-            <li><strong>Scan from a Photo</strong> reads a QR code in a photo or screenshot. The photo isn't kept.</li>
-            <li><strong>Open a File</strong> opens a note they sent you. Tapping the file in Messages or Mail works too.</li>
+            <li><strong>Scan from a photo</strong> reads a QR code in a photo or screenshot. The photo isn't kept.</li>
+            <li><strong>Open a file</strong> opens a note they sent you. Tapping the file in Messages or Mail works too.</li>
+            <li><strong>Received lately</strong> lists the newest notes friends sent you.</li>
           </ul>
-          <p>You see the note first, then save it to your Ledger under <strong>From friends</strong>, matched to your bottle if you have it.</p>
+          <p>You see the note first, then save it to your Ledger under <strong>Friends</strong>, matched to your bottle if you have it.</p>
         </div>
         <figure class="phone">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="images/scan-dark.jpg"><img src="images/scan-light.jpg" width="540" height="1174" loading="lazy" alt="The Scan tab."></picture>
+          <picture><source media="(prefers-color-scheme: dark)" srcset="images/scan-dark.jpg"><img src="images/scan-light.jpg" width="540" height="1174" loading="lazy" alt="The Scan tab with Scan from a photo, Open a file and Received lately."></picture>
         </figure>
       </div>
 
       <div class="guide-step" id="again">
         <div>
-          <div class="label">10</div>
+          <div class="label">11</div>
           <h3>Taste a bottle again</h3>
-          <p>Tap <strong>Taste Again</strong> on a tasting or a bottle. Start with an empty wheel, or <strong>start from last time</strong> with your previous flavors picked, then change what's different.</p>
-          <p>When you save, <strong>Since last time</strong> shows how similar the two tastings are, which flavors are new or gone, how your rating moved, and how long the bottle has been open. Starting a second tasting of the same bottle on the same day? BourbonSense asks whether you meant to continue the first one.</p>
+          <p>Tap <strong>Taste again</strong> on a bottle, or in a tasting's <strong>⋯</strong> menu. Start with an empty wheel, or start from last time with your previous flavors picked, then change what's different.</p>
+          <p>When you save, <strong>Since last time</strong> shows how alike the two pours are and what moved most; tap it for the full comparison. If the pour is close to one of another bottle, you'll see which.</p>
         </div>
         <figure class="phone">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="images/since-dark.jpg"><img src="images/since-light.jpg" width="540" height="1174" loading="lazy" alt="Since last time, after a repeat tasting."></picture>
+          <picture><source media="(prefers-color-scheme: dark)" srcset="images/saved-dark.jpg"><img src="images/saved-light.jpg" width="540" height="1174" loading="lazy" alt="A saved pour with Since last time: 64% alike, more spice, less mouthfeel."></picture>
         </figure>
       </div>
 
       <div class="guide-step" id="bottles">
         <div>
-          <div class="label">11</div>
+          <div class="label">12</div>
           <h3>Your bottles</h3>
-          <p>Tap a bottle's name on a tasting, or a row in the Ledger's <strong>By bottle</strong> view. Once you've tasted a bottle twice, its page sums up:</p>
+          <p>Tap a bottle's name on a tasting, or a row in the Ledger's <strong>By bottle</strong> view. A bottle's page shows:</p>
           <ul>
-            <li>how well your notes agree from one tasting to the next;</li>
-            <li>your latest and average rating;</li>
-            <li>your nose and palate signatures, combined;</li>
-            <li>the flavors you pick most;</li>
-            <li>every tasting, with how long the bottle had been open and how full it was.</li>
+            <li>how much your latest pour is like your first, and what changed most;</li>
+            <li>how many times you've tasted it, your average and latest rating;</li>
+            <li><strong>About this bottle</strong>: every fact you filled in, with <strong>Edit</strong>, and what's still empty with <strong>Add</strong>;</li>
+            <li>your signatures laid over each other, and every tasting, newest first.</li>
           </ul>
+          <p><strong>Taste again</strong> stays at the bottom.</p>
         </div>
-        <figure class="phone">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="images/summary-dark.jpg"><img src="images/summary-light.jpg" width="540" height="1174" loading="lazy" alt="A bottle's summary."></picture>
-        </figure>
+        <div class="stack">
+          <figure class="phone">
+            <picture><source media="(prefers-color-scheme: dark)" srcset="images/bottle-dark.jpg"><img src="images/bottle-light.jpg" width="540" height="1174" loading="lazy" alt="A bottle's page."></picture>
+          </figure>
+          <figure class="phone">
+            <picture><source media="(prefers-color-scheme: dark)" srcset="images/signatures-dark.jpg"><img src="images/signatures-light.jpg" width="540" height="1174" loading="lazy" alt="A bottle's signatures laid over each other."></picture>
+          </figure>
+        </div>
       </div>
 
       <div class="guide-step no-shot" id="settings">
         <div>
-          <div class="label">12</div>
+          <div class="label">13</div>
           <h3>Settings and backup</h3>
+          <p>Settings is a list; tap a row to open its page.</p>
           <dl class="terms">
             <div><dt>Your name</dt><dd>Shown on notes you share.</dd></div>
             <div><dt>Appearance</dt><dd>System, light or dark.</dd></div>
             <div><dt>Crash reports</dt><dd>On or off. They never include your notes, bottles or names.</dd></div>
             <div><dt>Barcode lookup</dt><dd>Look up an unknown barcode online. Only the barcode is sent.</dd></div>
-            <div><dt>Export</dt><dd>Saves your whole journal (without photos) to a file you keep wherever you like.</dd></div>
-            <div><dt>Import</dt><dd>Adds a backup file back in; nothing is duplicated.</dd></div>
-            <div><dt>Delete all</dt><dd>Removes everything from this phone, with a chance to export first.</dd></div>
-            <div><dt>Show the Tour</dt><dd>Replays the tour.</dd></div>
+            <div><dt>Export a backup</dt><dd>Saves your whole journal (without photos) to a file you keep wherever you like.</dd></div>
+            <div><dt>Import a backup</dt><dd>Adds a backup file back in, on iPhone or Android; nothing is duplicated.</dd></div>
+            <div><dt>Delete all data</dt><dd>Removes everything from this phone, with a chance to export first.</dd></div>
+            <div><dt>Show the tour</dt><dd>Replays the tour.</dd></div>
           </dl>
         </div>
       </div>
@@ -266,7 +321,7 @@
 
 <footer>
   <div class="wrap">
-    <hr class="double">
+    <hr class="rule">
     <div class="cols">
       <div>
         <div class="label">BourbonSense</div>

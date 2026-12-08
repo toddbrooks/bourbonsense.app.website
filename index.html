@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BourbonSense: a tasting journal for bourbon</title>
-<meta name="description" content="BourbonSense is a private tasting journal for bourbon on iPhone and Android. Note what you taste, see each pour's flavor signature, find bottles that taste alike and share notes with friends, with no accounts and no server.">
+<meta name="description" content="BourbonSense is a private tasting journal for bourbon on iPhone and Android. Note what you taste, see each pour's flavor signature, taste blind flights, find bottles that taste alike and share notes with friends, with no accounts and no server.">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#EFE6D2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1C1714" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F6F4EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121412" media="(prefers-color-scheme: dark)">
 <meta property="og:title" content="BourbonSense">
 <meta property="og:description" content="A private tasting journal for bourbon. Every pour gets a flavor signature.">
 <meta property="og:image" content="https://toddbrooks.github.io/bourbonsense.app.website/images/social.png">
@@ -35,12 +35,12 @@
       <div>
         <div class="label">A tasting journal</div>
         <h1 class="display">Every pour has a signature.</h1>
-        <hr class="double">
+        <hr class="rule">
         <p class="lede">BourbonSense is a tasting journal for bourbon. Note what you find on the nose and the palate, and every tasting gets a <em>signature</em>: a picture of its flavors you can compare, search and share with friends.</p>
-        <div class="status label">In beta · iPhone and Android</div>
+        <p class="status"><span class="tag bunker">In beta</span> <span class="hint">iPhone and Android</span></p>
         <p class="hint">Coming to the App Store and Google Play. No accounts, no server, no ads.</p>
         <div class="cta">
-          <a class="button primary" href="guide.html">See How It Works</a>
+          <a class="button primary" href="guide.html">See how it works</a>
           <a class="button secondary" href="#features">Features</a>
         </div>
       </div>
@@ -48,13 +48,13 @@
         <figure class="phone">
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="images/ledger-dark.jpg">
-            <img src="images/ledger-light.jpg" width="540" height="1174" alt="The Ledger: a list of tastings with a small flavor shape, the rating in stars and a Buy or Bunker verdict stamp for each bottle.">
+            <img src="images/ledger-light.jpg" width="540" height="1174" alt="The Ledger: your pours in columns for bottle, proof, stars and verdict, each with a small flavor shape and a Bunker or Buy tag.">
           </picture>
         </figure>
         <figure class="phone">
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="images/signature-dark.jpg">
-            <img src="images/signature-light.jpg" width="540" height="1174" alt="A tasting's page: the bottle, the date, four stars, a Buy stamp and the nose signature drawn as a radar chart.">
+            <source media="(prefers-color-scheme: dark)" srcset="images/palate-dark.jpg">
+            <img src="images/palate-light.jpg" width="540" height="1174" alt="A tasting of Eagle Rare 10: four and a half stars, a Bunker tag and the palate signature drawn as a radar, with Share, Compare and Similar at the bottom.">
           </picture>
         </figure>
       </div>
@@ -65,27 +65,27 @@
     <div class="wrap">
       <div class="label">Why BourbonSense</div>
       <h2>Taste more carefully. Remember what you liked.</h2>
-      <hr class="double">
+      <hr class="rule">
       <div class="benefits">
         <div class="benefit">
           <div class="label">Signature</div>
           <h3>See the shape of a pour</h3>
-          <p>Your notes become a radar of seven flavor families, one for the nose and one for the palate. Two pours that taste alike look alike.</p>
+          <p>Your notes become a radar of flavor families, one for the nose and one for the palate. Two pours that taste alike look alike.</p>
         </div>
         <div class="benefit">
           <div class="label">Find similar</div>
           <h3>Find what you'll enjoy</h3>
-          <p>Pick a tasting you loved and BourbonSense lists the bottles in your Ledger that taste most like it, with a percentage and what sets them apart.</p>
+          <p>Pick a pour you loved and BourbonSense lists the bottles in your Ledger that taste most like it, with a percentage and what they share.</p>
         </div>
         <div class="benefit">
-          <div class="label">Share</div>
-          <h3>Compare notes with friends</h3>
-          <p>Show a QR code across the table or send a file. Your friend's note lands next to yours, ready to compare side by side.</p>
+          <div class="label">Flights</div>
+          <h3>Taste blind, rank honestly</h3>
+          <p>Line up two to six pours, taste them without knowing which is which, then reveal the bottles and see where your stars landed.</p>
         </div>
         <div class="benefit">
           <div class="label">Private</div>
           <h3>Your journal stays yours</h3>
-          <p>No account to make and no server to trust. Tastings live on your phone and leave it only when you share them.</p>
+          <p>No account to make and no server to trust. Tastings live on your phone and leave it only when you share them with a friend.</p>
         </div>
       </div>
     </div>
@@ -95,20 +95,30 @@
     <div class="wrap">
       <div class="label">Features</div>
       <h2>From first sip to shared notes</h2>
-      <hr class="double">
+      <hr class="rule">
 
       <div class="feature">
-        <figure class="phone">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="images/wheel-dark.jpg">
-            <img src="images/wheel-light.jpg" width="540" height="1174" loading="lazy" alt="The nose step: the glass color, a flavor wheel of seven families and a list of recent flavors.">
-          </picture>
-        </figure>
+        <div class="pair">
+          <figure class="phone">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="images/wheel-dark.jpg">
+              <img src="images/wheel-light.jpg" width="540" height="1174" loading="lazy" alt="The nose step: the color in the glass, then a flavor wheel of seven families. Fruit shows four picks.">
+            </picture>
+            <figcaption class="hint">The wheel</figcaption>
+          </figure>
+          <figure class="phone">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="images/flavors-dark.jpg">
+              <img src="images/flavors-light.jpg" width="540" height="1174" loading="lazy" alt="The fruit family opened: apple, pear, cherry, dark cherry and more, each with three dots for its strength.">
+            </picture>
+            <figcaption class="hint">Flavors and strength</figcaption>
+          </figure>
+        </div>
         <div>
           <div class="label">Taste</div>
           <h3>A flavor wheel made for bourbon</h3>
-          <p>Tap a family on the wheel, then a flavor: more than 150 of them, from caramel and cherry to leather and rye spice. Tap a flavor again for each dot of strength, from a hint to dominant.</p>
-          <p>Add the color in the glass, how long the finish lasts, a rating in half stars, a verdict (Pass, Try, Buy or Bunker) and your own notes. Add the bottle by name, or scan its barcode (below).</p>
+          <p>Tap the green <strong>+</strong> from any tab. Tap a family on the wheel, then a flavor: more than 150 of them, from caramel and cherry to leather and rye spice. Three dots set its strength, from a hint to dominant.</p>
+          <p>Six short steps, and you can jump between them: the bottle, the nose, the palate, the finish, a rating in half stars with a verdict, and your notes. A pour takes a minute or two.</p>
         </div>
       </div>
 
@@ -116,16 +126,16 @@
         <div class="pair">
           <figure class="phone">
             <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="images/signature-dark.jpg">
-            <img src="images/signature-light.jpg" width="540" height="1174" loading="lazy" alt="A tasting's nose signature: a radar of seven flavor families.">
-          </picture>
+              <source media="(prefers-color-scheme: dark)" srcset="images/nose-dark.jpg">
+              <img src="images/nose-light.jpg" width="540" height="1174" loading="lazy" alt="A tasting's Nose tab: a radar of seven flavor families, leaning to fruit.">
+            </picture>
             <figcaption class="hint">Nose</figcaption>
           </figure>
           <figure class="phone">
             <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="images/palate-dark.jpg">
-            <img src="images/palate-light.jpg" width="540" height="1174" loading="lazy" alt="The same tasting's palate signature: a radar of eight families, mouthfeel included, with the flavors picked and their strength below.">
-          </picture>
+              <source media="(prefers-color-scheme: dark)" srcset="images/palate-dark.jpg">
+              <img src="images/palate-light.jpg" width="540" height="1174" loading="lazy" alt="The same tasting's Palate tab: a radar of eight families, mouthfeel included, with each flavor and its strength below.">
+            </picture>
             <figcaption class="hint">Palate</figcaption>
           </figure>
         </div>
@@ -133,22 +143,7 @@
           <div class="label">Signature</div>
           <h3>Two signatures for every pour</h3>
           <p>Each tasting gets a signature for the nose and another for the palate. The further a point reaches, the more that family stood out: sweet, fruit, grain, spice, wood, nut and roast, and floral and herbal, plus mouthfeel on the palate.</p>
-          <p>A pour that smells of caramel and oak can taste creamy and spicy, and the two shapes show it. Your flavors and their strength sit under each radar, with your notes.</p>
-        </div>
-      </div>
-
-      <div class="feature">
-        <figure class="phone">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="images/barcode-dark.jpg">
-            <img src="images/barcode-light.jpg" width="540" height="1174" loading="lazy" alt="The bottle step after scanning a barcode: found in the bottle catalog, Makers Mark, 90 proof, with Use These Details.">
-          </picture>
-        </figure>
-        <div>
-          <div class="label">Scan the barcode</div>
-          <h3>Point at the bottle, skip the typing</h3>
-          <p>Scan a bottle's barcode on the Bottle step. If you've logged it before, BourbonSense remembers it and asks whether it's the same bottle or a new batch, keeping the name and distillery so you only add the proof, batch or barrel.</p>
-          <p>A new barcode is checked against a catalog of about 2,150 bourbons, ryes and other American whiskeys built into the app, so it works with no connection. Not there either? Look it up online (only the barcode is sent), pick one of your bottles, or enter it yourself. Notes from friends carry their barcodes too, so your app learns from their scans.</p>
+          <p>Nose, Palate and Finish are tabs on the tasting's page. Your verdict says what you'd do next: <span class="tag pass">Pass</span> not for me, <span class="tag try">Try</span> worth a pour, <span class="tag buy">Buy</span> want a bottle, <span class="tag bunker">Bunker</span> buy a backup.</p>
         </div>
       </div>
 
@@ -156,24 +151,64 @@
         <div class="pair">
           <figure class="phone">
             <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="images/compare-dark.jpg">
-            <img src="images/compare-light.jpg" width="540" height="1174" loading="lazy" alt="Compare: a wheated bourbon and a 12-year wheated bourbon, 82% similar. Biggest differences: the 12 year found more nut and roast on the nose and palate, and more wood on the nose.">
-          </picture>
-            <figcaption class="hint">Differences</figcaption>
+              <source media="(prefers-color-scheme: dark)" srcset="images/flight-dark.jpg">
+              <img src="images/flight-light.jpg" width="540" height="1174" loading="lazy" alt="A blind flight of three pours, each a card with its number, flavor shape and stars. Pours 1 and 3 are picked: 56% alike, No. 1 has more sweetness, No. 3 more fruit.">
+            </picture>
+            <figcaption class="hint">The flight</figcaption>
           </figure>
           <figure class="phone">
             <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="images/compare-radar-dark.jpg">
-            <img src="images/compare-radar-light.jpg" width="540" height="1174" loading="lazy" alt="The two palate signatures drawn over each other, one solid and one dashed, then the flavors both picked (caramel, vanilla, toffee, toasted oak and more) with each one's strength side by side.">
+              <source media="(prefers-color-scheme: dark)" srcset="images/ranking-dark.jpg">
+              <img src="images/ranking-light.jpg" width="540" height="1174" loading="lazy" alt="The ranking after the reveal: your blind favorite was Weller Special Reserve, and the $29.99 Weller beat the $64.99 Blanton's.">
+            </picture>
+            <figcaption class="hint">The reveal</figcaption>
+          </figure>
+        </div>
+        <div>
+          <div class="label">Flights <span class="tag new">New</span></div>
+          <h3>Taste side by side, blind or not</h3>
+          <p>Set out two to six pours and taste each one. In a blind flight a friend pours, and you only see numbers. Tap any two pours to see how alike they are, and lay their signatures over each other.</p>
+          <p>Then reveal: pick the bottle each pour was, and BourbonSense ranks them by your stars, names your favorite, and tells you when a cheaper bottle beat a pricier one. Save the flight and every pour becomes an ordinary tasting.</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <figure class="phone">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="images/barcode-dark.jpg">
+            <img src="images/barcode-light.jpg" width="540" height="1174" loading="lazy" alt="The bottle step after scanning a barcode: found in the bottle catalog, Blanton's Gold, 103 proof, with Use these details.">
           </picture>
-            <figcaption class="hint">Similarities</figcaption>
+        </figure>
+        <div>
+          <div class="label">Scan the barcode</div>
+          <h3>Point at the bottle, skip the typing</h3>
+          <p>Scan a bottle's barcode on the Bottle step. If you've logged it before, it comes straight up, or you can add a new batch or barrel of it and keep the name and distillery.</p>
+          <p>A new barcode is checked against a catalog of about 2,160 bourbons, ryes and other American whiskeys built into the app, so it works with no connection. Not there either? Look it up online (only the barcode is sent), or enter the bottle yourself. Notes from friends carry their barcodes too.</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="pair">
+          <figure class="phone">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="images/compare-dark.jpg">
+              <img src="images/compare-light.jpg" width="540" height="1174" loading="lazy" alt="Compare: your Eagle Rare 10 and Sam's, 90% similar, with both palate signatures drawn over each other, one solid and one dashed.">
+            </picture>
+            <figcaption class="hint">Similarity</figcaption>
+          </figure>
+          <figure class="phone">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="images/compare-detail-dark.jpg">
+              <img src="images/compare-detail-light.jpg" width="540" height="1174" loading="lazy" alt="Further down Compare: the biggest differences. You found more fruit on the nose and more wood on the palate.">
+            </picture>
+            <figcaption class="hint">Differences</figcaption>
           </figure>
         </div>
         <div>
           <div class="label">Compare</div>
           <h3>Side by side, with the differences spelled out</h3>
-          <p>Pick any two tastings, yours or a friend's, and see how similar they are and which flavor families differ most.</p>
-          <p>Both signatures are drawn over each other, so you can see at a glance where they agree and where they part. Below the radars: the flavors you both picked, with each one's strength side by side, and the flavors only one of you found.</p>
+          <p>Pick any two tastings, yours or a friend's, and see how similar they are, both signatures drawn over each other, and which flavor families differ most.</p>
+          <p>Below the radars: the flavors you both picked, with each one's strength side by side, and the flavors only one of you found.</p>
         </div>
       </div>
 
@@ -181,56 +216,102 @@
         <figure class="phone">
           <picture>
             <source media="(prefers-color-scheme: dark)" srcset="images/similar-dark.jpg">
-            <img src="images/similar-light.jpg" width="540" height="1174" loading="lazy" alt="Find similar: bottles that taste like Eagle Rare 10, each with a match percentage and the flavors they share.">
+            <img src="images/similar-light.jpg" width="540" height="1174" loading="lazy" alt="Search: bottles like your Eagle Rare 10, ranked with a match percentage and the flavors they share. Woodford Reserve and Blanton's lead at 78%.">
           </picture>
         </figure>
         <div>
           <div class="label">Find similar</div>
           <h3>Bottles that taste alike</h3>
-          <p>Start from a tasting, or build a profile of the flavors you're in the mood for, and see your bottles ranked by how closely they match. Each bottle shows once, at its best match.</p>
+          <p>Tap <strong>Similar</strong> on a tasting, or open the Search tab and start from one of your pours or the flavors you're in the mood for. Your bottles come back ranked by how closely they match, each once, at its best match, with what they share and what they don't.</p>
         </div>
       </div>
 
       <div class="feature">
-        <figure class="phone">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="images/qr-dark.jpg">
-            <img src="images/qr-light.jpg" width="540" height="1174" loading="lazy" alt="A tasting shown as a QR code, ready for a friend to scan.">
-          </picture>
-        </figure>
+        <div class="pair">
+          <figure class="phone">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="images/share-dark.jpg">
+              <img src="images/share-light.jpg" width="540" height="1174" loading="lazy" alt="The Share screen: exactly what your friend gets, with Show QR code and Send file.">
+            </picture>
+            <figcaption class="hint">What they get</figcaption>
+          </figure>
+          <figure class="phone">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="images/qr-dark.jpg">
+              <img src="images/qr-light.jpg" width="540" height="1174" loading="lazy" alt="The tasting as a QR code: the code holds the whole note, so no signal is needed.">
+            </picture>
+            <figcaption class="hint">Across the table</figcaption>
+          </figure>
+        </div>
         <div>
           <div class="label">Share and scan</div>
           <h3>Pass a note across the table</h3>
-          <p>Show a QR code and your friend scans it with BourbonSense, or send the note as a file. You see exactly what they'll get first; the price you paid and your photos never go with it.</p>
-          <p>Notes from friends sit under From friends in your Ledger, apart from your own, and you can compare them with yours.</p>
+          <p>Show a QR code and your friend scans it on their Scan tab, or send the note as a file. You see exactly what they'll get first; the price you paid and your photos never go with it.</p>
+          <p>Notes from friends sit under <strong>Friends</strong> in your Ledger, apart from your own, ready to compare with yours.</p>
         </div>
       </div>
 
       <div class="feature">
         <figure class="phone">
           <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="images/since-dark.jpg">
-            <img src="images/since-light.jpg" width="540" height="1174" loading="lazy" alt="Since last time: 97% similar to the last tasting of this bottle, with what's new on the nose, the rating and the fill level.">
+            <source media="(prefers-color-scheme: dark)" srcset="images/saved-dark.jpg">
+            <img src="images/saved-light.jpg" width="540" height="1174" loading="lazy" alt="Entry No. 19 entered: Booker's, with its palate signature. Since last time on Nov 26: 64% alike, more spice and less mouthfeel.">
           </picture>
         </figure>
         <div>
           <div class="label">Taste again</div>
           <h3>Watch a bottle change</h3>
-          <p>Bourbon changes once it's open. Taste a bottle again, start from your last notes if you like, and BourbonSense shows what changed since last time, along with how long it's been open and how full it was.</p>
+          <p>Bourbon changes once it's open. Taste a bottle again and, as soon as you save, BourbonSense shows how alike this pour is to last time and what moved, along with the pour of another bottle it's closest to.</p>
         </div>
       </div>
 
       <div class="feature">
-        <figure class="phone">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="images/summary-dark.jpg">
-            <img src="images/summary-light.jpg" width="540" height="1174" loading="lazy" alt="A bottle's summary: six tastings, notes agree 88%, an average of 4.2 stars and a combined nose signature.">
-          </picture>
-        </figure>
+        <div class="pair">
+          <figure class="phone">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="images/bottle-dark.jpg">
+              <img src="images/bottle-light.jpg" width="540" height="1174" loading="lazy" alt="A bottle's page: Eagle Rare 10, 92% like your first pour, five tastings, a 4.3 average and 4.5 latest, then About this bottle.">
+            </picture>
+            <figcaption class="hint">The bottle</figcaption>
+          </figure>
+          <figure class="phone">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="images/signatures-dark.jpg">
+              <img src="images/signatures-light.jpg" width="540" height="1174" loading="lazy" alt="Further down: all five nose signatures of the bottle laid over each other.">
+            </picture>
+            <figcaption class="hint">Every pour, overlaid</figcaption>
+          </figure>
+        </div>
         <div>
           <div class="label">Your bottles</div>
           <h3>Everything you know about a bottle</h3>
-          <p>Every bottle gathers its tastings: how well your notes agree, your average rating, a combined signature and the flavors you pick most. Sort and filter your Ledger by rating, name, distillery or bottle.</p>
+          <p>Every bottle gathers its tastings: how your latest pour compares with your first, how many times you've tasted it, your average and latest rating, and every signature laid over the others.</p>
+          <p><strong>About this bottle</strong> keeps each fact you filled in, from proof and age to batch, barrel, store pick, price, opened date and barcode, and shows what's still empty.</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="pair">
+          <figure class="phone">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="images/ledger-dark.jpg">
+              <img src="images/ledger-light.jpg" width="540" height="1174" loading="lazy" alt="The Ledger, Each pour: every tasting as a row, sorted by stars.">
+            </picture>
+            <figcaption class="hint">Each pour</figcaption>
+          </figure>
+          <figure class="phone">
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="images/ledger-bottle-dark.jpg">
+              <img src="images/ledger-bottle-light.jpg" width="540" height="1174" loading="lazy" alt="The Ledger, By bottle: each bottle once, with a bottle glyph showing how full it was last time and how many pours you've logged.">
+            </picture>
+            <figcaption class="hint">By bottle</figcaption>
+          </figure>
+        </div>
+        <div>
+          <div class="label">The Ledger</div>
+          <h3>Your whole journal at a glance</h3>
+          <p>Every pour in a ruled list: bottle, proof, stars and verdict. Tap a column head to sort, search bottles, distilleries and notes, or filter by verdict and proof.</p>
+          <p><strong>By bottle</strong> shows each bottle once, with how many pours you've logged and how full it was last time.</p>
         </div>
       </div>
     </div>
@@ -240,7 +321,7 @@
     <div class="wrap">
       <div class="label">Privacy</div>
       <h2>No accounts. No server. No ads.</h2>
-      <hr class="double">
+      <hr class="rule">
       <div class="benefits">
         <div class="benefit">
           <h3>On your phone</h3>
@@ -256,7 +337,7 @@
         </div>
         <div class="benefit">
           <h3>Your backup</h3>
-          <p>Export your whole journal to a file whenever you like, and import it on a new phone.</p>
+          <p>Export your whole journal to a file whenever you like, and import it on a new phone, iPhone or Android.</p>
         </div>
       </div>
       <p class="hint">Looking up an unknown barcode online is optional: only the barcode goes to the lookup service, and it can be turned off in Settings.</p>
@@ -266,24 +347,24 @@
   <section>
     <div class="wrap">
       <div class="label">More screens</div>
-      <h2>A journal in letterpress</h2>
-      <hr class="double">
+      <h2>Plain type, one green, two themes</h2>
+      <hr class="rule">
       <div class="gallery">
         <figure class="phone">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="images/share-dark.jpg"><img src="images/share-light.jpg" width="540" height="1174" loading="lazy" alt="The Share screen, showing what your friend gets before you send it."></picture>
-          <figcaption class="hint">See what your friend gets</figcaption>
+          <picture><source media="(prefers-color-scheme: dark)" srcset="images/bottle-step-dark.jpg"><img src="images/bottle-step-light.jpg" width="540" height="1174" loading="lazy" alt="The first step of a tasting: search your bottles, add a new one, scan or type a barcode, or taste a flight."></picture>
+          <figcaption class="hint">Start a pour</figcaption>
         </figure>
         <figure class="phone">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="images/scan-dark.jpg"><img src="images/scan-light.jpg" width="540" height="1174" loading="lazy" alt="The Scan tab: scan with the camera, from a photo, or open a file."></picture>
-          <figcaption class="hint">Scan a friend's note</figcaption>
+          <picture><source media="(prefers-color-scheme: dark)" srcset="images/rating-dark.jpg"><img src="images/rating-light.jpg" width="540" height="1174" loading="lazy" alt="The rating step: four and a half stars and the four verdicts, Bunker chosen."></picture>
+          <figcaption class="hint">Stars and a verdict</figcaption>
         </figure>
         <figure class="phone">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="images/palate-dark.jpg"><img src="images/palate-light.jpg" width="540" height="1174" loading="lazy" alt="A tasting's palate signature, with mouthfeel."></picture>
-          <figcaption class="hint">The palate signature</figcaption>
+          <picture><source media="(prefers-color-scheme: dark)" srcset="images/facts-dark.jpg"><img src="images/facts-light.jpg" width="540" height="1174" loading="lazy" alt="The bottle on a tasting's page: distillery, proof, age, mash bill, bottled year, price, opened date and barcode."></picture>
+          <figcaption class="hint">Every bottle fact</figcaption>
         </figure>
         <figure class="phone">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="images/ledger-dark.jpg"><img src="images/ledger-light.jpg" width="540" height="1174" loading="lazy" alt="The Ledger of tastings."></picture>
-          <figcaption class="hint">The Ledger</figcaption>
+          <picture><source media="(prefers-color-scheme: dark)" srcset="images/scan-dark.jpg"><img src="images/scan-light.jpg" width="540" height="1174" loading="lazy" alt="The Scan tab: scan from a photo, open a file, and the notes friends sent lately."></picture>
+          <figcaption class="hint">Notes from friends</figcaption>
         </figure>
       </div>
       <p class="hint">Light and dark themes: this page follows your device's setting, like the app.</p>
@@ -294,7 +375,7 @@
     <div class="wrap">
       <div class="label">Questions</div>
       <h2>FAQ</h2>
-      <hr class="double">
+      <hr class="rule">
       <details>
         <summary>When can I get it?</summary>
         <p>BourbonSense is in a private beta with friends now and is coming to the App Store (iPhone, iOS 18 or later) and Google Play (Android 10 or later).</p>
@@ -305,19 +386,23 @@
       </details>
       <details>
         <summary>What is a signature?</summary>
-        <p>A signature turns the flavors you picked, and how strong each was, into scores for seven families: sweet, fruit, grain, spice, wood, nut and roast, and floral and herbal (plus mouthfeel on the palate). Drawn as a radar, it shows a pour's shape at a glance, and it's what Compare and Find similar measure.</p>
+        <p>A signature turns the flavors you picked, and how strong each was, into scores for seven families: sweet, fruit, grain, spice, wood, nut and roast, and floral and herbal (plus mouthfeel on the palate). Drawn as a radar, it shows a pour's shape at a glance, and it's what Compare, Similar and flights measure.</p>
+      </details>
+      <details>
+        <summary>How does a blind flight work?</summary>
+        <p>Someone else pours two to six bottles into numbered glasses. You taste each one in BourbonSense without the bottle, then tap <strong>Reveal</strong> and pick which bottle each pour was. Your ranking follows your stars, so the labels can't sway you.</p>
       </details>
       <details>
         <summary>Do I need an internet connection?</summary>
-        <p>No. Tasting, the Ledger, Compare, Find similar and sharing by QR code all work offline. Only the optional online barcode lookup uses the internet.</p>
+        <p>No. Tasting, flights, the Ledger, Compare, Similar and sharing by QR code all work offline. Only the optional online barcode lookup uses the internet.</p>
       </details>
       <details>
         <summary>What if I get a new phone?</summary>
-        <p>Export your journal from Settings and import the file on the new phone. Your phone's own backup also keeps it.</p>
+        <p>Export a backup from Settings and import the file on the new phone, even if you switch between iPhone and Android.</p>
       </details>
       <details>
         <summary>Is there a tour?</summary>
-        <p>Yes. New users see a short tour after setting up, and anyone can replay it from Settings → Show the Tour. The <a href="guide.html">guide</a> covers the same ground in more detail.</p>
+        <p>Yes. New users see a short tour after setting up, and anyone can replay it from <strong>Settings → Show the tour</strong>. The <a href="guide.html">guide</a> covers the same ground in more detail.</p>
       </details>
     </div>
   </section>
@@ -325,7 +410,7 @@
 
 <footer>
   <div class="wrap">
-    <hr class="double">
+    <hr class="rule">
     <div class="cols">
       <div>
         <div class="label">BourbonSense</div>
@@ -340,7 +425,7 @@
       <div>
         <div class="label">Credits</div>
         <p class="hint">Bottle catalog built from the State of Iowa's liquor product list (Iowa Department of Revenue), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
-        <p class="hint">Typefaces Rye, Libre Caslon Text and Courier Prime under the SIL Open Font License (<a href="fonts/OFL-Rye.txt">Rye</a>, <a href="fonts/OFL-LibreCaslonText.txt">Libre Caslon Text</a>, <a href="fonts/OFL-CourierPrime.txt">Courier Prime</a>).</p>
+        <p class="hint">Typefaces IBM Plex Sans and IBM Plex Mono under the SIL Open Font License (<a href="fonts/OFL-IBMPlexSans.txt">Plex Sans</a>, <a href="fonts/OFL-IBMPlexMono.txt">Plex Mono</a>).</p>
       </div>
     </div>
     <p class="made hint">Made with ♥ in Texas</p>
