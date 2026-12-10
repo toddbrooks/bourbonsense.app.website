@@ -1,5 +1,5 @@
-// BourbonSense home page: example cards, step picker, signature overlay, the typed line and the theme button.
-// No network requests and nothing stored but the theme choice (localStorage "bs-theme"). The page reads fine
+// BourbonSense home page: example cards, step picker, signature overlay and the typed line (the theme button is theme.js).
+// No network requests and nothing stored. The page reads fine
 // without this script: the first card, step and overlay are already in the HTML.
 (function () {
   "use strict";
@@ -157,33 +157,4 @@
       io.observe(strike);
     }
   }
-
-  // Theme: follows the device until the visitor picks one with the button; the pick is kept in this browser.
-  var root = document.documentElement;
-  var toggle = document.getElementById("theme-toggle");
-  var systemDark = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
-  function isDark() {
-    var t = root.getAttribute("data-theme");
-    if (t === "dark") return true;
-    if (t === "light") return false;
-    return !!(systemDark && systemDark.matches);
-  }
-  function syncTheme() {
-    var t = root.getAttribute("data-theme");
-    // Screenshots in <picture> follow the media query; point them at the chosen theme.
-    Array.prototype.forEach.call(document.querySelectorAll("source[data-dark]"), function (s) {
-      s.media = t === "dark" ? "all" : t === "light" ? "not all" : "(prefers-color-scheme: dark)";
-    });
-    var label = isDark() ? "Switch to light theme" : "Switch to dark theme";
-    toggle.setAttribute("aria-label", label);
-    toggle.title = label;
-  }
-  toggle.addEventListener("click", function () {
-    var next = isDark() ? "light" : "dark";
-    root.setAttribute("data-theme", next);
-    try { localStorage.setItem("bs-theme", next); } catch (e) { /* private mode: the choice lasts for this visit */ }
-    syncTheme();
-  });
-  if (systemDark && systemDark.addEventListener) systemDark.addEventListener("change", syncTheme);
-  syncTheme();
 })();

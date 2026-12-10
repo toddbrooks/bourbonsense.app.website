@@ -3,11 +3,12 @@
 The public landing page and user guide for BourbonSense, a private tasting journal for bourbon (iPhone and Android).
 
 - `index.html`: landing page, the "record card" design (features, compare, privacy, FAQ)
-- `home.css`, `home.js`: the landing page's styles and script. Light and dark follow the device; the sun/moon button overrides it, and that choice is kept in this browser (`localStorage`, key `bs-theme`). Without the script the page still reads in full.
-- `guide.html`, `404.html`: how to use the app, and the not-found page
-- `styles.css`: the app's F1 design (IBM Plex, bottle green), light and dark, used by the guide and the 404 page
-- `images/`: screenshots from the app (light and dark) and icons
-- `fonts/`: Stick No Bills, Courier Prime and Libre Franklin for the landing page; IBM Plex Sans and Mono for the guide. All under the SIL Open Font License, served from this site
+- `guide.html`: how to use the app; `404.html`: the not-found page (links are absolute, since GitHub Pages serves it at any path)
+- `home.css`: the site's styles, tokens, header and footer, light and dark; `guide.css` adds the guide and 404 layouts
+- `home.js`: the landing page's example cards, step picker and overlay. Without it the page still reads in full.
+- `theme.js`: the sun/moon button on every page. Light and dark follow the device; the button overrides it, and that choice is kept in this browser (`localStorage`, key `bs-theme`)
+- `images/`: screenshots from the app (light and dark), icons and `social.png` (the 1200 × 630 link preview)
+- `fonts/`: Stick No Bills, Courier Prime and Libre Franklin, under the SIL Open Font License, served from this site
 
 At launch: set `data-launched="true"` on the landing page's `<html>` and put the App Store and Google Play URLs in its store links (hero and closing card). That swaps the beta lines and buttons for the store buttons.
 

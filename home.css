@@ -1,6 +1,6 @@
-/* BourbonSense home page: the record card design (muted folder ground, Stick No Bills stencil).
-   Light and dark follow the device; a choice made with the theme button is kept in localStorage
-   and set as data-theme on <html>. guide.html and 404.html still use styles.css (F1). */
+/* BourbonSense site: the record card design (muted folder ground, Stick No Bills stencil).
+   Light and dark follow the device; a choice made with the theme button (theme.js) is kept in localStorage
+   and set as data-theme on <html>. The guide and the 404 page add guide.css. */
 
 @font-face { font-family: "Stick No Bills"; src: url("fonts/sticknobills.ttf") format("truetype"); font-weight: 200 800; font-display: swap; }
 @font-face { font-family: "Courier Prime"; src: url("fonts/courierprime_regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
