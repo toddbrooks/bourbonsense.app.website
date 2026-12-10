@@ -19,6 +19,8 @@
 <link rel="stylesheet" href="home.css">
 <!-- Apply a theme the visitor picked with the theme button before the page paints. Stored only in this browser. -->
 <script>try{var t=localStorage.getItem("bs-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<!-- Hold the example radar's draw until it scrolls into view (home.js starts it); if home.js never runs, it starts at load. -->
+<script>if("IntersectionObserver"in window){var h=document.documentElement;h.classList.add("radar-hold");addEventListener("load",function(){if(!window.bsRadarArmed)h.classList.remove("radar-hold")})}</script>
 <script src="home.js" defer></script>
 <script src="theme.js" defer></script>
 </head>

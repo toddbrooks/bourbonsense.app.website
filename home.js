@@ -139,12 +139,13 @@
   // The example radar draws when it scrolls into view, once (below the fold on phones). Paused, the line stays
   // hidden and the wash clear; a tab picked before then shows its radar without the animation.
   var radar = document.querySelector("#pour-card svg");
-  if (radar && "IntersectionObserver" in window) {
-    radar.classList.add("radar", "waiting");
+  var root = document.documentElement;
+  if (radar && root.classList.contains("radar-hold")) {
+    window.bsRadarArmed = true;
     var ro = new IntersectionObserver(function (entries) {
       if (!entries.some(function (e) { return e.isIntersecting; })) return;
       ro.disconnect();
-      radar.classList.remove("waiting");
+      root.classList.remove("radar-hold");
     }, { threshold: 0.6 });
     ro.observe(radar);
   }
