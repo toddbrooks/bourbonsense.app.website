@@ -1,0 +1,78 @@
+/* BourbonSense guide and 404 page: the record card design, on top of home.css (tokens, type, header, footer, theme). */
+
+/* Page head */
+.page-head { padding-top: 28px; padding-bottom: 72px; }
+.page-head .lede { margin-top: 22px; }
+
+/* Contents: an index card */
+.index-card { margin-top: 40px; background: var(--f-card); color: var(--f-ink); border: 1px solid var(--f-edge); border-radius: 6px;
+  padding: 24px 32px 28px; box-shadow: 0 22px 40px -24px var(--shadow); }
+.index-card h2 { font: 700 16px var(--typed); color: var(--f-red); margin: 0; display: flex; justify-content: space-between; gap: 16px; }
+.index-card .double-rule { margin: 10px 0 4px; }
+.toc { columns: 2 300px; column-gap: 48px; margin: 0; padding: 0; list-style: none; }
+.toc li { break-inside: avoid; border-bottom: 1px solid var(--f-blue-rule); }
+.toc a { display: flex; gap: 14px; align-items: baseline; padding: 11px 0; text-decoration: none; font: 18px var(--typed); }
+.toc a:hover { text-decoration: underline; }
+.toc .n { color: var(--f-red); min-width: 4.2em; font-weight: 700; white-space: nowrap; }
+
+/* Steps */
+.guide-body .section { padding-block: 24px 88px; }
+.guide-step { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 64px; padding: 56px 0; border-bottom: 1px solid var(--rule);
+  align-items: start; scroll-margin-top: 16px; }
+.guide-step:first-child { padding-top: 40px; }
+.guide-step.no-shot { grid-template-columns: minmax(0, 1fr); }
+.guide-step .label { display: flex; align-items: center; gap: 8px; font: 700 18px var(--typed); color: var(--red); }
+.guide-step .label::before { content: "No."; margin-right: -2px; }
+.guide-step h3 { font-family: var(--stencil); font-weight: 800; font-size: clamp(36px, 4vw, 48px); line-height: 1; margin: 8px 0 18px; }
+.guide-step p, .guide-step ol, .guide-step ul { max-width: 36em; }
+.guide-step p { margin: 0 0 14px; }
+.guide-step ol, .guide-step ul { padding-left: 1.3em; margin: 0 0 16px; }
+.guide-step li { margin: 8px 0; }
+.guide-step li::marker { color: var(--red); font-family: var(--typed); font-weight: 700; }
+.guide-step strong { font-weight: 700; }
+.guide-step a { color: var(--red); }
+
+/* Terms: ruled rows, like the fields on a tasting card */
+dl.terms { margin: 4px 0 18px; max-width: 38em; border-top: 1.5px solid var(--ink); }
+dl.terms div { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--blue-rule); }
+dl.terms dt { font-size: 15px; font-weight: 700; color: var(--ink-soft); padding-top: 2px; }
+dl.terms dd { margin: 0; }
+
+/* Verdicts and markers, set like the stamps on the cards */
+.tag { display: inline-block; font: 700 13px/1 var(--typed); letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 7px 3px;
+  border-radius: 3px; vertical-align: 2px; border: 1.5px solid currentColor; }
+.tag.bunker { color: var(--red); outline: 1px solid currentColor; outline-offset: 1.5px; margin-inline: 2px; }
+.tag.buy { color: var(--red); }
+.tag.try { color: var(--ink); }
+.tag.pass { color: var(--ink-soft); border-style: dashed; }
+.tag.new { color: var(--blue); }
+.guide-step .dots { display: inline; color: var(--red); letter-spacing: 0.02em; white-space: nowrap; font-family: var(--typed); }
+
+/* Screenshots */
+.guide-step .phone { margin: 0; max-width: 300px; border: 0; border-radius: 0; overflow: visible; box-shadow: none; }
+.guide-step .phone img { border-radius: 26px; border: 1px solid var(--card-edge); box-shadow: 0 30px 50px -30px var(--shadow); }
+.guide-step .phone figcaption { margin-top: 12px; text-align: center; font: 15px var(--typed); color: var(--ink-soft); }
+.stack { display: grid; gap: 28px; }
+
+/* Not found */
+.lost { padding-top: 40px; padding-bottom: 120px; }
+.lost .folder-card { background: var(--f-card); color: var(--f-ink); border: 1px solid var(--f-edge); border-radius: 6px; padding: 48px;
+  box-shadow: 0 22px 40px -24px var(--shadow); max-width: 880px; }
+.lost .entry-top { font-size: 18px; }
+.lost h1 { font-size: clamp(56px, 9vw, 112px); line-height: 0.92; margin-top: 10px; }
+.lost .double-rule { margin: 22px 0; }
+.lost p { font-size: 20px; margin: 0 0 24px; max-width: 30em; }
+.lost .actions .btn { background: var(--f-ink); color: var(--f-card); }
+.lost .actions a.plain { color: var(--f-ink); font-weight: 700; padding: 12px 6px; }
+
+@media (max-width: 960px) {
+  .guide-step { grid-template-columns: minmax(0, 1fr); gap: 32px; padding: 44px 0; }
+  .guide-step .phone { max-width: 260px; }
+  .stack { grid-template-columns: repeat(2, minmax(0, 260px)); gap: 16px; }
+  .index-card { padding: 20px 20px 24px; }
+  .lost .folder-card { padding: 32px 22px; }
+}
+@media (max-width: 520px) {
+  dl.terms div { grid-template-columns: 1fr; gap: 2px; }
+  .stack { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

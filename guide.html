@@ -6,53 +6,67 @@
 <title>How to use BourbonSense</title>
 <meta name="description" content="A guide to BourbonSense: recording a tasting on the flavor wheel, reading a signature, tasting a blind flight, comparing tastings, finding similar bottles, sharing with friends and tasting a bottle again.">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#F6F4EF" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#121412" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#DDCB98" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1B1814" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="styles.css">
+<link rel="preload" href="fonts/sticknobills.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="guide.css">
+<!-- Apply a theme the visitor picked with the theme button before the page paints. Stored only in this browser. -->
+<script>try{var t=localStorage.getItem("bs-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script src="theme.js" defer></script>
 </head>
 <body>
 
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="./"><img src="images/icon-512.png" alt="" width="36" height="36"><span>BourbonSense</span></a>
-    <nav class="nav" aria-label="Site">
-      <a href="./#features">Features</a>
-      <a href="guide.html" aria-current="page">How to use it</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap top">
+  <a class="brand" href="./"><img src="images/icon-512.png" alt="" width="36" height="36"><span>BourbonSense</span></a>
+  <nav class="nav" aria-label="Site">
+    <div class="nav-links">
+      <a href="./#how">How it works</a>
+      <a href="./#compare">Compare</a>
       <a href="./#privacy">Privacy</a>
-      <a href="./#faq">FAQ</a>
-    </nav>
-  </div>
+      <a href="guide.html" aria-current="page">Guide</a>
+      <a href="./#questions">Questions</a>
+    </div>
+    <div class="nav-actions">
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch theme" title="Switch theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+      </button>
+    </div>
+  </nav>
 </header>
 
-<main>
-  <section>
-    <div class="wrap">
-      <div class="label">Guide</div>
-      <h2 style="font-size: clamp(38px, 5.5vw, 60px);">How to use BourbonSense</h2>
-      <hr class="rule">
-      <p class="intro">The tab bar along the bottom has <strong>Ledger</strong> (your tastings), <strong>Search</strong> (find similar), the green <strong>+</strong> (a new tasting, from any tab), <strong>Scan</strong> (a friend's note) and <strong>Settings</strong>. Pages you open from a tab, like a tasting or a bottle, hide the bar; go back to see it again. This guide walks through it all in the order you'll probably use it.</p>
-      <ul class="toc">
-        <li><a href="#start">1. Getting started</a></li>
-        <li><a href="#tasting">2. Record a tasting</a></li>
-        <li><a href="#wheel">3. The flavor wheel</a></li>
-        <li><a href="#ledger">4. The Ledger</a></li>
-        <li><a href="#signature">5. A tasting's page</a></li>
-        <li><a href="#flight">6. Taste a flight</a></li>
-        <li><a href="#compare">7. Compare two tastings</a></li>
-        <li><a href="#similar">8. Find similar bottles</a></li>
-        <li><a href="#share">9. Share a tasting</a></li>
-        <li><a href="#scan">10. Receive a friend's note</a></li>
-        <li><a href="#again">11. Taste a bottle again</a></li>
-        <li><a href="#bottles">12. Your bottles</a></li>
-        <li><a href="#settings">13. Settings and backup</a></li>
-      </ul>
-    </div>
-  </section>
+<main id="main">
+<section class="wrap page-head" aria-labelledby="guide-title">
+  <h1 id="guide-title" class="stencil">How to use BourbonSense</h1>
+  <p class="lede">The tab bar along the bottom has <strong>Ledger</strong> (your tastings), <strong>Search</strong> (find similar), the green <strong>+</strong> (a new tasting, from any tab), <strong>Scan</strong> (a friend's note) and <strong>Settings</strong>. Pages you open from a tab, like a tasting or a bottle, hide the bar; go back to see it again. This guide walks through it all in the order you'll probably use it.</p>
+  <nav class="index-card" aria-labelledby="toc-title">
+    <h2 id="toc-title"><span>Contents</span><span>13 sections</span></h2>
+    <div class="double-rule"></div>
+    <ol class="toc">
+        <li><a href="#start"><span class="n">No. 1</span><span>Getting started</span></a></li>
+        <li><a href="#tasting"><span class="n">No. 2</span><span>Record a tasting</span></a></li>
+        <li><a href="#wheel"><span class="n">No. 3</span><span>The flavor wheel</span></a></li>
+        <li><a href="#ledger"><span class="n">No. 4</span><span>The Ledger</span></a></li>
+        <li><a href="#signature"><span class="n">No. 5</span><span>A tasting's page</span></a></li>
+        <li><a href="#flight"><span class="n">No. 6</span><span>Taste a flight</span></a></li>
+        <li><a href="#compare"><span class="n">No. 7</span><span>Compare two tastings</span></a></li>
+        <li><a href="#similar"><span class="n">No. 8</span><span>Find similar bottles</span></a></li>
+        <li><a href="#share"><span class="n">No. 9</span><span>Share a tasting</span></a></li>
+        <li><a href="#scan"><span class="n">No. 10</span><span>Receive a friend's note</span></a></li>
+        <li><a href="#again"><span class="n">No. 11</span><span>Taste a bottle again</span></a></li>
+        <li><a href="#bottles"><span class="n">No. 12</span><span>Your bottles</span></a></li>
+        <li><a href="#settings"><span class="n">No. 13</span><span>Settings and backup</span></a></li>
+    </ol>
+  </nav>
+</section>
 
-  <section>
-    <div class="wrap">
+  <section class="sheet guide-body" aria-label="Guide">
+    <div class="wrap section">
 
       <div class="guide-step no-shot" id="start">
         <div>
@@ -84,7 +98,7 @@
           <p>When you save, the pour gets an entry number. <strong>Pour another</strong> starts the next tasting.</p>
         </div>
         <figure class="phone">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="images/bottle-step-dark.jpg"><img src="images/bottle-step-light.jpg" width="540" height="1174" loading="lazy" alt="The Bottle step: search your bottles, New bottle, Scan barcode, Type a barcode, and Taste a flight."></picture>
+          <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="images/bottle-step-dark.jpg"><img src="images/bottle-step-light.jpg" width="540" height="1174" loading="lazy" alt="The Bottle step: search your bottles, New bottle, Scan barcode, Type a barcode, and Taste a flight."></picture>
         </figure>
       </div>
 
@@ -101,10 +115,10 @@
         </div>
         <div class="stack">
           <figure class="phone">
-            <picture><source media="(prefers-color-scheme: dark)" srcset="images/wheel-dark.jpg"><img src="images/wheel-light.jpg" width="540" height="1174" loading="lazy" alt="The nose step with the glass color and the flavor wheel."></picture>
+            <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="images/wheel-dark.jpg"><img src="images/wheel-light.jpg" width="540" height="1174" loading="lazy" alt="The nose step with the glass color and the flavor wheel."></picture>
           </figure>
           <figure class="phone">
-            <picture><source media="(prefers-color-scheme: dark)" srcset="images/flavors-dark.jpg"><img src="images/flavors-light.jpg" width="540" height="1174" loading="lazy" alt="The fruit flavors, each with three strength dots."></picture>
+            <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="images/flavors-dark.jpg"><img src="images/flavors-light.jpg" width="540" height="1174" loading="lazy" alt="The fruit flavors, each with three strength dots."></picture>
           </figure>
         </div>
       </div>
@@ -124,7 +138,7 @@
         </div>
         <div class="stack">
           <figure class="phone">
-            <picture><source media="(prefers-color-scheme: dark)" srcset="images/ledger-dark.jpg"><img src="images/ledger-light.jpg" width="540" height="1174" loading="lazy" alt="The Ledger, one row per bottle, with column heads for bottle, proof, stars and verdict."></picture>
+            <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="images/ledger-dark.jpg"><img src="images/ledger-light.jpg" width="540" height="1174" loading="lazy" alt="The Ledger, one row per bottle, with column heads for bottle, proof, stars and verdict."></picture>
           </figure>
         </div>
       </div>
@@ -144,11 +158,11 @@
         </div>
         <div class="stack">
           <figure class="phone">
-            <picture><source media="(prefers-color-scheme: dark)" srcset="images/nose-dark.jpg"><img src="images/nose-light.jpg" width="540" height="1174" loading="lazy" alt="A tasting's Nose tab: seven flavor families."></picture>
+            <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="images/nose-dark.jpg"><img src="images/nose-light.jpg" width="540" height="1174" loading="lazy" alt="A tasting's Nose tab: seven flavor families."></picture>
             <figcaption class="hint">Nose</figcaption>
           </figure>
           <figure class="phone">
-            <picture><source media="(prefers-color-scheme: dark)" srcset="images/palate-dark.jpg"><img src="images/palate-light.jpg" width="540" height="1174" loading="lazy" alt="The same tasting's Palate tab, with mouthfeel as an eighth family."></picture>
+            <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="images/palate-dark.jpg"><img src="images/palate-light.jpg" width="540" height="1174" loading="lazy" alt="The same tasting's Palate tab, with mouthfeel as an eighth family."></picture>
             <figcaption class="hint">Palate</figcaption>
           </figure>
         </div>
@@ -170,11 +184,11 @@
         </div>
         <div class="stack">
           <figure class="phone">
-            <picture><source media="(prefers-color-scheme: dark)" srcset="images/flight-dark.jpg"><img src="images/flight-light.jpg" width="540" height="1174" loading="lazy" alt="A blind flight of three pours, two picked to compare."></picture>
+            <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="images/flight-dark.jpg"><img src="images/flight-light.jpg" width="540" height="1174" loading="lazy" alt="A blind flight of three pours, two picked to compare."></picture>
             <figcaption class="hint">The flight</figcaption>
           </figure>
           <figure class="phone">
-            <picture><source media="(prefers-color-scheme: dark)" srcset="images/ranking-dark.jpg"><img src="images/ranking-light.jpg" width="540" height="1174" loading="lazy" alt="The ranking after the reveal, with the blind favorite."></picture>
+            <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="images/ranking-dark.jpg"><img src="images/ranking-light.jpg" width="540" height="1174" loading="lazy" alt="The ranking after the reveal, with the blind favorite."></picture>
             <figcaption class="hint">The ranking</figcaption>
           </figure>
         </div>
@@ -194,11 +208,11 @@
         </div>
         <div class="stack">
           <figure class="phone">
-            <picture><source media="(prefers-color-scheme: dark)" srcset="images/compare-dark.jpg"><img src="images/compare-light.jpg" width="540" height="1174" loading="lazy" alt="Compare: 90% similar, with both palate signatures overlaid."></picture>
+            <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="images/compare-dark.jpg"><img src="images/compare-light.jpg" width="540" height="1174" loading="lazy" alt="Compare: 90% similar, with both palate signatures overlaid."></picture>
             <figcaption class="hint">Similarity</figcaption>
           </figure>
           <figure class="phone">
-            <picture><source media="(prefers-color-scheme: dark)" srcset="images/compare-detail-dark.jpg"><img src="images/compare-detail-light.jpg" width="540" height="1174" loading="lazy" alt="Compare's biggest differences."></picture>
+            <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="images/compare-detail-dark.jpg"><img src="images/compare-detail-light.jpg" width="540" height="1174" loading="lazy" alt="Compare's biggest differences."></picture>
             <figcaption class="hint">Differences</figcaption>
           </figure>
         </div>
@@ -217,7 +231,7 @@
           <p>Each bottle shows once, at its best match, with the flavors it shares; weaker matches also show how they differ. <strong>Filter</strong> narrows the results the same ways as in the Ledger, and can include the bottle you started from.</p>
         </div>
         <figure class="phone">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="images/similar-dark.jpg"><img src="images/similar-light.jpg" width="540" height="1174" loading="lazy" alt="Similar results with match percentages."></picture>
+          <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="images/similar-dark.jpg"><img src="images/similar-light.jpg" width="540" height="1174" loading="lazy" alt="Similar results with match percentages."></picture>
         </figure>
       </div>
 
@@ -233,10 +247,10 @@
         </div>
         <div class="stack">
           <figure class="phone">
-            <picture><source media="(prefers-color-scheme: dark)" srcset="images/share-dark.jpg"><img src="images/share-light.jpg" width="540" height="1174" loading="lazy" alt="The Share screen with Show QR code and Send file."></picture>
+            <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="images/share-dark.jpg"><img src="images/share-light.jpg" width="540" height="1174" loading="lazy" alt="The Share screen with Show QR code and Send file."></picture>
           </figure>
           <figure class="phone">
-            <picture><source media="(prefers-color-scheme: dark)" srcset="images/qr-dark.jpg"><img src="images/qr-light.jpg" width="540" height="1174" loading="lazy" alt="The tasting's QR code."></picture>
+            <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="images/qr-dark.jpg"><img src="images/qr-light.jpg" width="540" height="1174" loading="lazy" alt="The tasting's QR code."></picture>
           </figure>
         </div>
       </div>
@@ -254,7 +268,7 @@
           <p>You see the note first, then save it to your Ledger under <strong>Friends</strong>, matched to your bottle if you have it.</p>
         </div>
         <figure class="phone">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="images/scan-dark.jpg"><img src="images/scan-light.jpg" width="540" height="1174" loading="lazy" alt="The Scan tab with Scan from a photo, Open a file and Received lately."></picture>
+          <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="images/scan-dark.jpg"><img src="images/scan-light.jpg" width="540" height="1174" loading="lazy" alt="The Scan tab with Scan from a photo, Open a file and Received lately."></picture>
         </figure>
       </div>
 
@@ -266,7 +280,7 @@
           <p>When you save, <strong>Since last time</strong> shows how alike the two pours are and what moved most; tap it for the full comparison. If the pour is close to one of another bottle, you'll see which.</p>
         </div>
         <figure class="phone">
-          <picture><source media="(prefers-color-scheme: dark)" srcset="images/saved-dark.jpg"><img src="images/saved-light.jpg" width="540" height="1174" loading="lazy" alt="A saved pour with Since last time: 64% alike, more spice, less mouthfeel."></picture>
+          <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="images/saved-dark.jpg"><img src="images/saved-light.jpg" width="540" height="1174" loading="lazy" alt="A saved pour with Since last time: 64% alike, more spice, less mouthfeel."></picture>
         </figure>
       </div>
 
@@ -286,10 +300,10 @@
         </div>
         <div class="stack">
           <figure class="phone">
-            <picture><source media="(prefers-color-scheme: dark)" srcset="images/bottle-dark.jpg"><img src="images/bottle-light.jpg" width="540" height="1174" loading="lazy" alt="A bottle's page."></picture>
+            <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="images/bottle-dark.jpg"><img src="images/bottle-light.jpg" width="540" height="1174" loading="lazy" alt="A bottle's page."></picture>
           </figure>
           <figure class="phone">
-            <picture><source media="(prefers-color-scheme: dark)" srcset="images/signatures-dark.jpg"><img src="images/signatures-light.jpg" width="540" height="1174" loading="lazy" alt="A bottle's signatures laid over each other."></picture>
+            <picture><source data-dark media="(prefers-color-scheme: dark)" srcset="images/signatures-dark.jpg"><img src="images/signatures-light.jpg" width="540" height="1174" loading="lazy" alt="A bottle's signatures laid over each other."></picture>
           </figure>
         </div>
       </div>
@@ -317,22 +331,25 @@
   </section>
 </main>
 
-<footer>
+<footer class="band">
   <div class="wrap">
-    <hr class="rule">
-    <div class="cols">
+    <div class="foot">
       <div>
-        <div class="label">BourbonSense</div>
-        <p>A tasting journal for bourbon, for adults of legal drinking age (21 and over in the US).</p>
+        <div class="name">BourbonSense</div>
+        <p>A tasting journal for bourbon, for adults of legal drinking age (21 and over in the US). Made in Texas.</p>
         <p><a href="./">Home</a></p>
       </div>
       <div>
-        <div class="label">Drinking responsibly</div>
+        <h3>Drinking responsibly</h3>
         <p>Rethinking Drinking (NIH / NIAAA): <a href="https://www.rethinkingdrinking.niaaa.nih.gov/">rethinkingdrinking.niaaa.nih.gov</a></p>
         <p>SAMHSA National Helpline: 1-800-662-4357, free, confidential, 24/7</p>
       </div>
+      <div>
+        <h3>Credits</h3>
+        <p class="small">Bottle catalog built from the State of Iowa's liquor product list (Iowa Department of Revenue), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; the Pennsylvania Liquor Control Board's <a href="https://www.pa.gov/agencies/lcb/supplier-vendors/wine-and-spirits-suppliers/item-catalogs">wholesale spirits catalog</a>; and the Maine Bureau of Alcoholic Beverages and Lottery Operations' <a href="https://www.mainespirits.com/">spirits price list</a>.</p>
+        <p class="small">Typefaces Stick No Bills, Courier Prime and Libre Franklin under the SIL Open Font License (<a href="fonts/OFL-StickNoBills.txt">Stick No Bills</a>, <a href="fonts/OFL-CourierPrime.txt">Courier Prime</a>, <a href="fonts/OFL-LibreFranklin.txt">Libre Franklin</a>).</p>
+      </div>
     </div>
-    <p class="made hint">Made with ♥ in Texas</p>
   </div>
 </footer>
 </body>

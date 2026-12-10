@@ -2,18 +2,75 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Page not found · BourbonSense</title>
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="favicon.png">
-<link rel="stylesheet" href="styles.css">
+<meta name="theme-color" content="#DDCB98" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1B1814" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/home.css">
+<link rel="stylesheet" href="/guide.css">
+<script>try{var t=localStorage.getItem("bs-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script src="/theme.js" defer></script>
 </head>
 <body>
-<main class="wrap" style="padding-block: 64px;">
-  <div class="label">404</div>
-  <h1 class="display" style="font-size: 52px; margin: 6px 0 0;">Nothing in this glass.</h1>
-  <hr class="rule">
-  <p>That page doesn't exist. Head back to <a href="./">BourbonSense</a> or the <a href="guide.html">guide</a>.</p>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap top">
+  <a class="brand" href="/"><img src="/images/icon-512.png" alt="" width="36" height="36"><span>BourbonSense</span></a>
+  <nav class="nav" aria-label="Site">
+    <div class="nav-links">
+      <a href="/#how">How it works</a>
+      <a href="/#compare">Compare</a>
+      <a href="/#privacy">Privacy</a>
+      <a href="/guide.html">Guide</a>
+      <a href="/#questions">Questions</a>
+    </div>
+    <div class="nav-actions">
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch theme" title="Switch theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+<section class="wrap lost" aria-labelledby="lost-title">
+  <div class="folder-card">
+    <div class="entry-top"><span>No. 404</span><span>Not on file</span></div>
+    <h1 id="lost-title" class="stencil">Nothing in this glass.</h1>
+    <div class="double-rule"></div>
+    <p>That page doesn't exist. It may have moved, or the link has a typo.</p>
+    <div class="actions">
+      <a class="btn" href="/">Back to BourbonSense</a>
+      <a class="plain" href="/guide.html">Read the guide</a>
+    </div>
+  </div>
+</section>
 </main>
+
+<footer class="band">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="name">BourbonSense</div>
+        <p>A tasting journal for bourbon, for adults of legal drinking age (21 and over in the US). Made in Texas.</p>
+        <p><a href="/">Home</a></p>
+      </div>
+      <div>
+        <h3>Drinking responsibly</h3>
+        <p>Rethinking Drinking (NIH / NIAAA): <a href="https://www.rethinkingdrinking.niaaa.nih.gov/">rethinkingdrinking.niaaa.nih.gov</a></p>
+        <p>SAMHSA National Helpline: 1-800-662-4357, free, confidential, 24/7</p>
+      </div>
+      <div>
+        <h3>Credits</h3>
+        <p class="small">Bottle catalog built from the State of Iowa's liquor product list (Iowa Department of Revenue), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; the Pennsylvania Liquor Control Board's <a href="https://www.pa.gov/agencies/lcb/supplier-vendors/wine-and-spirits-suppliers/item-catalogs">wholesale spirits catalog</a>; and the Maine Bureau of Alcoholic Beverages and Lottery Operations' <a href="https://www.mainespirits.com/">spirits price list</a>.</p>
+        <p class="small">Typefaces Stick No Bills, Courier Prime and Libre Franklin under the SIL Open Font License (<a href="/fonts/OFL-StickNoBills.txt">Stick No Bills</a>, <a href="/fonts/OFL-CourierPrime.txt">Courier Prime</a>, <a href="/fonts/OFL-LibreFranklin.txt">Libre Franklin</a>).</p>
+      </div>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
