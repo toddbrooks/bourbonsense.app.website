@@ -136,6 +136,19 @@
     r.addEventListener("change", function () { if (r.checked) showOver(Number(r.value)); });
   });
 
+  // The example radar draws when it scrolls into view, once (below the fold on phones). Paused, the line stays
+  // hidden and the wash clear; a tab picked before then shows its radar without the animation.
+  var radar = document.querySelector("#pour-card svg");
+  if (radar && "IntersectionObserver" in window) {
+    radar.classList.add("radar", "waiting");
+    var ro = new IntersectionObserver(function (entries) {
+      if (!entries.some(function (e) { return e.isIntersecting; })) return;
+      ro.disconnect();
+      radar.classList.remove("waiting");
+    }, { threshold: 0.6 });
+    ro.observe(radar);
+  }
+
   // "Two pours. One table." strikes in letter by letter when it scrolls into view (skipped with reduced motion).
   var strike = document.getElementById("strike");
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
