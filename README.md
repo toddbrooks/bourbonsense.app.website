@@ -3,7 +3,7 @@
 The public landing page and user guide for BourbonSense, a private tasting journal for bourbon (iPhone and Android).
 
 - `index.html`: landing page, the "record card" design (features, compare, privacy, FAQ)
-- `guide.html`: how to use the app; `privacy.html`: the privacy policy (keep it matching the shipped app and the app repo's `docs/store/privacy-labels.md`); `404.html`: the not-found page (links are absolute, since GitHub Pages serves it at any path)
+- `guide.html`: how to use the app; `privacy.html`: the privacy policy; `terms.html`: the Terms of Use (source: the app repo's `docs/legal/terms-of-use.md`) (keep it matching the shipped app and the app repo's `docs/store/privacy-labels.md`); `404.html`: the not-found page (links are absolute, since GitHub Pages serves it at any path)
 - `home.css`: the site's styles, tokens, header and footer, light and dark; `guide.css` adds the guide and 404 layouts
 - `home.js`: the landing page's example cards, step picker and overlay. Without it the page still reads in full.
 - `theme.js`: the sun/moon button on every page. Light and dark follow the device; the button overrides it, and that choice is kept in this browser (`localStorage`, key `bs-theme`)
