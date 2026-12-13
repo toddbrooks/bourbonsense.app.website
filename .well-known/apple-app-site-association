@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["Y96QK48AAD.com.thecodefoundry.bourbonsense"],
+        "components": [
+          { "/": "/n", "comment": "Shared tasting notes; the note itself is in the fragment (PRD §10.2)" }
+        ]
+      }
+    ]
+  }
+}
