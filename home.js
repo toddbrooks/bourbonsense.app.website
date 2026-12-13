@@ -10,31 +10,31 @@
 
   // Example pours (palate signatures, 0 to 5 per family). The same values are written into index.html.
   var POURS = [
-    { name: "Eagle Rare 10 Year", lot: "0412", date: "Dec 6, 2026", proof: "90 proof, 4.5 stars", verdict: "BUNKER",
+    { name: "Lantern Row 8 Year", lot: "0412", date: "Dec 6, 2026", proof: "94 proof, 4.5 stars", verdict: "BUNKER",
       nose: [["Caramel", 2], ["Cherry", 2], ["Leather", 1]],
       palate: [["Toffee", 3], ["Dark cherry", 2], ["Orange peel", 2], ["Toasted oak", 2], ["Almond", 1], ["Silky", 1]],
       note: "Opened at the Hendersons. Better than the last bottle.",
       v: [4.0, 2.9, 0.2, 0.8, 1.9, 1.3, 0.2, 1.1] },
-    { name: "Booker's", lot: "0398", date: "Nov 21, 2026", proof: "125 proof, 4 stars", verdict: "BUY",
+    { name: "Kettle Ridge Cask Strength", lot: "0398", date: "Nov 21, 2026", proof: "118.2 proof, 4 stars", verdict: "BUY",
       nose: [["Dusty rickhouse", 2], ["Vanilla", 2], ["Roasted peanut", 2]],
       palate: [["Charred oak", 3], ["Rye spice", 2], ["Black pepper", 2], ["Pecan", 2], ["Brown sugar", 2], ["Warming", 3]],
       note: "Needs a few drops of water. The peanut is there.",
       v: [3.0, 1.2, 1.0, 3.4, 3.6, 2.6, 0.3, 3.2] },
-    { name: "Weller Special Reserve", lot: "0377", date: "Nov 2, 2026", proof: "90 proof, 4 stars", verdict: "BUY",
+    { name: "Thistlewood Wheated", lot: "0377", date: "Nov 2, 2026", proof: "95 proof, 4 stars", verdict: "BUY",
       nose: [["Vanilla", 2], ["Cornbread", 1], ["Honeysuckle", 1]],
       palate: [["Honey", 3], ["Caramel", 2], ["Bread dough", 2], ["Baked apple", 2], ["Creamy", 1]],
       note: "Easy pour for a newcomer. Wheat shows.",
       v: [3.8, 2.0, 2.2, 0.5, 1.0, 1.4, 0.8, 1.6] }
   ];
   var OVERS = [
-    { who: "Sam", label: "Sam's Eagle Rare 10", v: [3.6, 3.4, 0.4, 1.0, 1.4, 0.9, 0.6, 1.3] },
-    { who: "Booker's", label: "your Booker's", v: POURS[1].v },
-    { who: "Weller", label: "your Weller Special Reserve", v: POURS[2].v }
+    { who: "Sam", label: "Sam's Lantern Row 8", v: [3.6, 3.4, 0.4, 1.0, 1.4, 0.9, 0.6, 1.3] },
+    { who: "Kettle Ridge", label: "your Kettle Ridge Cask Strength", v: POURS[1].v },
+    { who: "Thistlewood", label: "your Thistlewood Wheated", v: POURS[2].v }
   ];
   var STEPS = [
     { img: "wheel", alt: "The nose step: the color in the glass, then a flavor wheel of seven families." },
     { img: "flavors", alt: "The fruit family opened: apple, pear, cherry and more, each with three dots for its strength." },
-    { img: "palate", alt: "A tasting of Eagle Rare 10 with its palate signature drawn as a radar." }
+    { img: "palate", alt: "A tasting of Kettle Ridge Store Pick with its palate signature drawn as a radar." }
   ];
 
   function points(v, cx, cy, r) {
@@ -117,7 +117,7 @@
     });
   });
 
-  // Compare: lay another signature over your Eagle Rare 10 and list the three biggest differences.
+  // Compare: lay another signature over your Lantern Row 8 and list the three biggest differences.
   var mine = POURS[0].v;
   function showOver(i) {
     var o = OVERS[i];
@@ -129,7 +129,7 @@
     diffs.forEach(function (x) {
       ul.appendChild(el("li", null, o.who + ": " + (x.d > 0 ? "more " : "less ") + SHORT[x.k] + " (" + (x.d > 0 ? "+" : "") + x.d.toFixed(1) + ")"));
     });
-    document.getElementById("cmp-label").textContent = "Your Eagle Rare 10 signature with " + o.label + " laid over it. " +
+    document.getElementById("cmp-label").textContent = "Your Lantern Row 8 signature with " + o.label + " laid over it. " +
       diffs.map(function (x, j) { var w = x.d > 0 ? "more " : "less "; return (j === 0 ? w.charAt(0).toUpperCase() + w.slice(1) : w) + SHORT[x.k] + " by " + Math.abs(x.d).toFixed(1); }).join(", ") + ".";
   }
   Array.prototype.forEach.call(document.querySelectorAll('input[name="over"]'), function (r) {
