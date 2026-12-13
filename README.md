@@ -14,4 +14,4 @@ At launch: set `data-launched="true"` on the landing page's `<html>` and put the
 
 Static files, no build step and no third-party requests (no analytics, no cookies, no web fonts from elsewhere). Published with GitHub Pages from `main`.
 
-Later (BourbonSense M2.4) this site also serves `bourbonsense.app`: the shared-note viewer at `/n` and the app-link files in `/.well-known/`.
+- `n/`: the shared-note viewer (BourbonSense F-11) and `.well-known/`: the app-link files. **Generated** from the app repo's `web/` by its `scripts/web/build-site.sh`; edit them there and copy them in again, never by hand here. `.nojekyll` lets Pages serve the `.well-known` folder.

@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.thecodefoundry.bourbonsense",
+      "sha256_cert_fingerprints": [
+        "41:4E:5A:F0:34:99:71:29:85:DF:1C:EE:1A:32:26:4E:31:62:9B:39:5A:CD:59:A0:6D:3A:F8:F1:2A:12:4E:1A"
+      ]
+    }
+  }
+]

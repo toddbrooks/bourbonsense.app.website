@@ -1,0 +1,113 @@
+/* F-11 web viewer in the app's F1 style (PRD §8, decision 0009; WV-2). Token values mirror app/…/Theme/Palette.swift:
+   change both. Fonts are the app's IBM Plex files, served from this site (WV-4). */
+@font-face { font-family: "Plex Sans"; src: url("fonts/ibmplexsans_regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Plex Sans"; src: url("fonts/ibmplexsans_semibold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Plex Mono"; src: url("fonts/ibmplexmono_regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Plex Mono"; src: url("fonts/ibmplexmono_semibold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+
+:root {
+  color-scheme: light dark;
+  --paper: #F6F4EF; --field: #FFFFFF; --ink: #16181D; --ink-soft: #5A5E66;
+  --accent: #1F5A41; --on-accent: #FFFFFF; --signature: rgba(179, 54, 28, 0.18);
+  --rule: rgba(22, 24, 29, 0.12); --rule-strong: rgba(22, 24, 29, 0.20);
+  --accent-soft: rgba(31, 90, 65, 0.10); --try: rgba(22, 24, 29, 0.07);
+  --ring-outer: rgba(22, 24, 29, 0.34);
+  --button-shadow: 0 4px 10px rgba(31, 90, 65, 0.22);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #121412; --field: #1B1E1B; --ink: #E9ECE6; --ink-soft: #A4ABA3;
+    --accent: #7CC4A0; --on-accent: #0F1A14; --signature: rgba(232, 102, 74, 0.30);
+    --rule: rgba(233, 236, 230, 0.12); --rule-strong: rgba(233, 236, 230, 0.22);
+    --accent-soft: rgba(124, 196, 160, 0.14); --try: rgba(233, 236, 230, 0.09);
+    --ring-outer: rgba(233, 236, 230, 0.34);
+    --button-shadow: none;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 400 1.0625rem/1.5 "Plex Sans", system-ui, sans-serif; /* 17 px: the app's text minimum */
+}
+a { color: var(--accent); }
+
+.top, main, .foot { max-width: 40rem; margin: 0 auto; padding-left: 1rem; padding-right: 1rem; }
+.top { padding-top: 1rem; padding-bottom: .25rem; }
+.brand, .eyebrow, .label, .section-head h2, .tag, .facts dt, .axis {
+  font-family: "Plex Mono", ui-monospace, monospace; font-weight: 600; text-transform: uppercase; letter-spacing: .08em;
+}
+.brand { font-size: .8125rem; color: var(--ink-soft); text-decoration: none; }
+main { padding-top: 1.25rem; padding-bottom: 2rem; }
+.foot { padding-bottom: 2.5rem; color: var(--ink-soft); font-size: .9375rem; }
+.foot a { color: var(--ink-soft); }
+
+.eyebrow { font-size: .8125rem; color: var(--ink-soft); margin: 0 0 .5rem; }
+h1 {
+  font-weight: 600; font-size: 2rem; line-height: 1.15; margin: 0 0 .5rem; overflow-wrap: anywhere;
+  hyphens: none;
+}
+p { margin: 0 0 1rem; }
+.meta { color: var(--ink-soft); margin: 0 0 .75rem; }
+.hint { color: var(--ink-soft); font-size: 1rem; }
+.data { font-family: "Plex Mono", ui-monospace, monospace; font-size: .9375rem; } /* 15 px: the data minimum */
+
+/* The line under the title: date, stars, verdict. */
+.summary {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem;
+  padding: .75rem 0; border-top: 1.5px solid var(--ink); margin-bottom: 1rem;
+}
+.stars { display: inline-flex; align-items: center; gap: .375rem; }
+.stars svg { width: 1.125rem; height: 1.125rem; }
+.stars .value { font-family: "Plex Mono", ui-monospace, monospace; font-weight: 600; }
+.tag { font-size: .8125rem; padding: .25rem .5rem; border-radius: 4px; border: 1px solid transparent; }
+.tag.bunker { background: var(--accent); color: var(--on-accent); }
+.tag.buy { background: var(--accent-soft); color: var(--accent); }
+.tag.try { background: var(--try); color: var(--ink); }
+.tag.pass { border-color: var(--rule-strong); color: var(--ink-soft); }
+
+section { margin: 1.75rem 0 0; }
+.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; border-bottom: 1.5px solid var(--ink); padding-bottom: .375rem; margin-bottom: .75rem; }
+.section-head h2 { font-size: .8125rem; margin: 0; color: var(--ink-soft); }
+.section-head .label { font-size: .8125rem; color: var(--ink-soft); font-weight: 400; }
+
+.radar { display: block; width: 100%; max-width: 22rem; margin: .5rem auto 1rem; overflow: visible; }
+.radar .ring { fill: none; stroke: var(--rule-strong); stroke-width: .8; }
+.radar .ring.outer { stroke: var(--ring-outer); stroke-width: 1; }
+.radar .spoke { stroke: var(--rule-strong); stroke-width: .8; }
+.radar .plot { fill: var(--signature); stroke: var(--ink); stroke-width: 1.5; stroke-linejoin: round; }
+.radar .axis { fill: var(--ink-soft); font-size: 13px; letter-spacing: .06em; font-weight: 400; }
+
+.flavors { list-style: none; margin: 0; padding: 0; }
+.flavors li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 2.75rem; border-bottom: 1px solid var(--rule); }
+.dots { display: inline-flex; gap: .375rem; }
+.dot { width: .75rem; height: .75rem; border-radius: 50%; border: 1.5px solid var(--rule-strong); }
+.dot.on { background: var(--accent); border-color: var(--accent); }
+.note { margin-top: .75rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+.facts { margin: 0; }
+.facts div { display: grid; grid-template-columns: 7rem 1fr; gap: .75rem; align-items: baseline; padding: .625rem 0; border-bottom: 1px solid var(--rule); }
+.facts dt { font-size: .8125rem; color: var(--ink-soft); }
+.facts dd { margin: 0; overflow-wrap: anywhere; }
+.swatch { display: inline-block; width: .875rem; height: .875rem; border-radius: 50%; margin-right: .5rem; vertical-align: -1px; border: 1px solid var(--rule-strong); }
+
+.actions { display: flex; flex-direction: column; gap: .625rem; margin-top: 2rem; }
+.button {
+  display: flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: .5rem 1rem; border-radius: 8px;
+  font: 600 1.0625rem/1.2 "Plex Sans", system-ui, sans-serif; text-align: center; text-decoration: none; cursor: pointer;
+  border: 1px solid transparent;
+}
+.button.primary { background: var(--accent); color: var(--on-accent); box-shadow: var(--button-shadow); }
+.button.secondary { background: var(--field); color: var(--ink); border-color: var(--rule-strong); }
+.button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+.gate { margin-top: 1rem; }
+
+/* Wider screens: a wider column, the two buttons side by side. */
+@media (min-width: 46rem) {
+  .top, main, .foot { max-width: 46rem; }
+  .actions { flex-direction: row; }
+  .actions .button { flex: 1; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }

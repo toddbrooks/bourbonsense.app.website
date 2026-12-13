@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<!-- WV-4: nothing leaves the page. Scripts, styles and fonts come only from this site; no fetches at all. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>A BourbonSense tasting note</title>
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="viewer.css">
+<script type="module" src="js/viewer/main.js"></script>
+</head>
+<body>
+<!-- F-11 web viewer. The note lives in the link's #fragment, which browsers never send to the server (WV-1, SH-4).
+     Built from web/ in the app repo by web/scripts/build-site.ts; edit it there, not in the website repo. -->
+<header class="top"><a class="brand" href="/">BourbonSense</a></header>
+<main id="app">
+  <p class="eyebrow">Tasting note</p>
+  <h1>A friend shared a tasting note with you</h1>
+  <p>Open this link on a phone with BourbonSense installed and the note opens in the app.</p>
+  <noscript><p class="hint">To read the note in this browser, turn on JavaScript. The note is inside the link itself; nothing was uploaded.</p></noscript>
+</main>
+<footer class="foot"><a href="/privacy.html">Privacy policy</a> · <a href="/terms.html">Terms of Use</a></footer>
+</body>
+</html>
