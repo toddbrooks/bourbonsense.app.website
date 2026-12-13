@@ -1,7 +1,7 @@
 // F-11 entry point: read the note from the #fragment (WV-1), ask for the age (AG-4), then show it (WV-2).
 // No storage, cookies or requests (WV-4): the answer to the age question lasts for this page view only.
 import { decodePayload, ShareDecodeError } from "../share/decode.js";
-import { decodeBase64URL } from "../share/base64url.js";
+import { payloadFromFragment } from "../share/link.js";
 import { indexTaxonomy,                  } from "./taxonomy.js";
 import { noteView, errorText } from "./model.js";
 import { showAgeGate, showMessage, showNote } from "./page.js";
@@ -16,7 +16,7 @@ function start()       {
 
   let bytes            ;
   try {
-    bytes = decodeBase64URL(fragment);
+    bytes = payloadFromFragment(fragment);
   } catch {
     const e = errorText("invalid");
     showMessage(main, e.title, e.body);
