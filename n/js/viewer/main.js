@@ -10,6 +10,7 @@ import { taxonomy } from "./taxonomy-data.js";
 function start()       {
   const main = document.getElementById("app");
   if (!main) return;
+  document.documentElement.setAttribute("data-viewer", "started"); // boot.js reports a viewer that never got here.
   const fragment = location.hash.slice(1);
   if (!fragment) return; // The static page already explains what a share link is.
 
